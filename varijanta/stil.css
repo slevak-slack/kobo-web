@@ -123,15 +123,16 @@ body{padding:0;background:#fff}
 .nav-jez>a[lang] .zastava{width:28px;height:19px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.18);display:block}
 .nav-jez>a[lang]:hover .zastava{box-shadow:0 0 0 2px var(--crvena)}
 .nav-jez>a.akt[lang] .zastava{box-shadow:0 0 0 2px var(--crvena)}
-.zag-tel{display:none;flex:none;width:42px;height:42px;border-radius:50%;background:var(--crvena);color:#fff;place-items:center;margin-left:auto}
-.zag-tel svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2}
+.zag-tel,.zag-upit{display:none;flex:none;width:42px;height:42px;border-radius:50%;background:var(--crvena);color:#fff;place-items:center}
+.zag-upit{margin-left:auto;margin-right:-8px}
+.zag-tel svg,.zag-upit svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-width:2}
 .hamb{display:none;flex:none;width:44px;height:44px;border:0;background:none;cursor:pointer;flex-direction:column;justify-content:center;gap:5px;padding:0 10px}
 .hamb span{display:block;height:2px;background:var(--tamna);border-radius:2px;transition:transform .25s,opacity .25s}
 .zag.otv .hamb span:nth-child(1){transform:translateY(7px) rotate(45deg)}
 .zag.otv .hamb span:nth-child(2){opacity:0}
 .zag.otv .hamb span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 @media(max-width:1080px){
-  .zag-tel{display:grid}.hamb{display:flex}
+  .zag-tel,.zag-upit{display:grid}.hamb{display:flex}
   .nav{position:absolute;top:68px;left:0;right:0;margin:0;flex-direction:column;align-items:stretch;gap:0;background:#fff;
     border-bottom:1px solid var(--rub);box-shadow:0 20px 40px rgba(0,0,0,.08);padding:8px 14px 16px;display:none;max-height:calc(100vh - 68px);overflow:auto}
   .zag.otv .nav{display:flex}
