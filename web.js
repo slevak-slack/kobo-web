@@ -11,3 +11,9 @@
     els.forEach(function(el){io.observe(el);});
   } else els.forEach(function(el){el.classList.add('vidljivo');});
 })();
+
+(function(){var t=document.getElementById('tema'),d=document.documentElement,m=document.querySelector('meta[name=theme-color]');
+  function boja(){if(m)m.setAttribute('content',d.classList.contains('tamno')?'#161616':'#5B0F00');}
+  boja();
+  if(t)t.addEventListener('click',function(){var on=d.classList.toggle('tamno');try{localStorage.setItem('kobo-tema',on?'tamno':'svijetlo');}catch(e){}boja();});
+})();
