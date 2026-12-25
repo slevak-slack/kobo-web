@@ -123,9 +123,10 @@
 :where(#b4) .bu .red{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 :where(#b4) .bu label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--siva-tekst);letter-spacing:.2px}
 :where(#b4) .bu label b{color:var(--crvena);font-weight:600}
-:where(#b4) .bu input,:where(#b4) .bu textarea{font:400 16px 'Noto Sans',sans-serif;color:var(--tamna);border:1.5px solid var(--rub);border-radius:12px;padding:12px 14px;background:var(--svijetla);width:100%;transition:border-color .15s,background .15s}
-:where(#b4) .bu input:focus,:where(#b4) .bu textarea:focus{outline:0;border-color:var(--crvena);background:#fff}
-:where(#b4) .bu textarea{min-height:150px;resize:vertical}
+:where(#b4) .bu input,:where(#b4) .bu textarea,:where(#b4) .bu select{font:400 16px 'Noto Sans',sans-serif;color:var(--tamna);border:1.5px solid var(--rub);border-radius:12px;padding:12px 14px;background:var(--svijetla);width:100%;transition:border-color .15s,background .15s}
+:where(#b4) .bu input:focus,:where(#b4) .bu textarea:focus,:where(#b4) .bu select:focus{outline:0;border-color:var(--crvena);background:#fff}
+:where(#b4) .bu select{appearance:auto;height:50px}
+:where(#b4) .bu textarea{min-height:130px;resize:vertical}
 :where(#b4) .bu .priv{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;line-height:1.45}
 :where(#b4) .bu .priv input{width:18px;height:18px;flex:none;margin-top:1px;accent-color:var(--crvena)}
 :where(#b4) .bu .med{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
@@ -155,6 +156,10 @@
         <label><span>Telefon</span><input name="telefon" type="tel" autocomplete="tel" maxlength="40"></label>
       </div>
       <label><span>E-mail <b>*</b></span><input name="email" type="email" autocomplete="email" maxlength="160" required></label>
+      <div class="red">
+        <label><span>Vrsta nekretnine</span><select name="vrsta"><option value="">– odaberite –</option><option>Stan</option><option>Obiteljska kuća</option><option>Zemljište</option><option>Poslovni prostor / zgrada</option><option>Vještačenje za sud</option><option>Ostalo</option></select></label>
+        <label><span>Mjesto</span><input name="mjesto" maxlength="80" placeholder="npr. Osijek"></label>
+      </div>
       <label><span>Poruka <b>*</b></span><textarea name="poruka" maxlength="4000" required placeholder="Npr. procjena stana od 65 m² u Osijeku za kredit u banci…"></textarea></label>
       <label class="med" aria-hidden="true"><span>Web stranica</span><input name="web" tabindex="-1" autocomplete="off"></label>
       <label class="priv"><input type="checkbox" name="privola" required> Slažem se da se moji podaci koriste za odgovor na ovaj upit.</label>
@@ -175,7 +180,7 @@
     function poruka(cls, html){ st.className = 'status ' + cls; st.innerHTML = html; }
     function mailto(){
       var p = f.elements;
-      var tijelo = p.poruka.value + '\n\n' + p.ime.value + '\n' + p.email.value + (p.telefon.value ? '\n' + p.telefon.value : '');
+      var tijelo = [p.vrsta.value, p.mjesto.value].filter(Boolean).join(', ') + '\n\n' + p.poruka.value + '\n\n' + p.ime.value + '\n' + p.email.value + (p.telefon.value ? '\n' + p.telefon.value : '');
       return 'mailto:' + MAIL + '?subject=' + encodeURIComponent('Upit s weba – ' + p.ime.value) + '&body=' + encodeURIComponent(tijelo);
     }
     f.addEventListener('submit', function(ev){
@@ -187,7 +192,9 @@
       if (p.web.value) return poruka('ok', 'Hvala, upit je poslan.');            /* robot – tiho ignoriraj */
       if (!URL_UPITA) { location.href = mailto(); return poruka('ok', 'Otvara se vaš program za e-poštu s pripremljenom porukom.'); }
       var d = new URLSearchParams();
-      ['ime','telefon','email','poruka','web'].forEach(function(k){ d.append(k, p[k].value.trim()); });
+      var uvod = [p.vrsta.value && ('Vrsta: ' + p.vrsta.value), p.mjesto.value.trim() && ('Mjesto: ' + p.mjesto.value.trim())].filter(Boolean).join(' · ');
+      ['ime','telefon','email','web'].forEach(function(k){ d.append(k, p[k].value.trim()); });
+      d.append('poruka', (uvod ? uvod + '\n\n' : '') + p.poruka.value.trim());
       d.append('stranica', location.href); d.append('t', String(Date.now() - t0));
       gumb.disabled = true; poruka('', 'Šaljem…');
       fetch(URL_UPITA, {method:'POST', body:d}).then(function(r){ return r.json(); }).then(function(j){
@@ -221,9 +228,9 @@
 </div>
 </main>
 <footer class="pod"><div class="pod-in">
-  <div class="pod-l"><b>KOBO</b>, vl. Stjepan Levak<br><span>Istraživanje tržišta, snimanje iz zraka, virtualne šetnje</span><br>Hrvatske Republike 43, 31000 Osijek</div>
-  <div class="pod-c"><a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a> · <a href="../kontakt/">Kontakt</a></div>
-  <div class="pod-d"><b>Samostalna djelatnost sudskog vještaka</b><br>Stjepan Levak<br><span>Procjene nekretnina i građevinska vještačenja</span><br>Ilirska 93, 31000 Osijek</div>
+  <div class="pod-l"><b>KOBO</b>, vl. Stjepan Levak<br><span class="pod-ozn">Ured za stranke</span><br>Hrvatske Republike 43, 31000 Osijek<br><span>dolazak uz dogovoreni termin</span></div>
+  <div class="pod-c"><a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a><br><a href="mailto:kobosavjetovanje@gmail.com">kobosavjetovanje@gmail.com</a><br><a href="../kontakt/">Kontakt →</a></div>
+  <div class="pod-d"><b>Samostalna djelatnost sudskog vještaka</b><br>Stjepan Levak<br><span>sjedište Ilirska 93, 31000 Osijek (nije adresa za stranke)</span></div>
 </div><div class="pod-mal">© 2026 KOBO · Sva prava pridržana</div></footer>
 <script src="../web.js" defer></script>
 </body></html>

@@ -131,9 +131,14 @@ body{padding:0;background:#fff}
     border-bottom:1px solid var(--rub);box-shadow:0 20px 40px rgba(0,0,0,.08);padding:8px 14px 16px;display:none;max-height:calc(100vh - 68px);overflow:auto}
   .zag.otv .nav{display:flex}
   .nav>a,.nav-pod>button{border-radius:10px;padding:12px 10px;font-size:16px;width:100%}
-  .nav-menu{position:static;display:block;border:0;box-shadow:none;padding:0 0 4px 12px;min-width:0}
+  .nav-menu{position:static;display:none;border:0;box-shadow:none;padding:0 0 4px 12px;min-width:0}
+  .nav-pod:hover .nav-menu,.nav-pod:focus-within .nav-menu{display:none}
+  .nav-pod.otv .nav-menu{display:block}
   .nav-pod:before{display:none}
-  .nav-pod>button svg{display:none}
+  .nav-pod>button{justify-content:space-between}
+  .nav-pod>button svg{display:block;width:20px;height:20px;transition:transform .2s}
+  .nav-pod.otv>button svg{transform:rotate(180deg)}
+  .nav{max-height:calc(100dvh - 68px)}
   .nav>a[lang]{display:inline-flex;width:auto}
 }
 .pod{background:var(--tamna);color:rgba(255,255,255,.78);font-size:14px}
@@ -141,7 +146,10 @@ body{padding:0;background:#fff}
 .pod b{color:#fff;font-family:'Oswald';font-weight:500;letter-spacing:.6px;font-size:16px}
 .pod a{color:#fff}.pod a:hover{color:#ff8f86}
 .pod-l{text-align:left}.pod-c{text-align:center;white-space:nowrap;font-size:15px}.pod-d{text-align:right}
-.pod-tel{font-weight:600}
+.pod-tel{font-weight:600;font-size:17px}
+.pod-ozn{color:#ff8f86 !important;font-size:12px;letter-spacing:.8px;text-transform:uppercase;font-weight:600}
+.pod-c{line-height:1.9}
+.pod-d span{font-size:13px;color:rgba(255,255,255,.6)}
 .pod-mal{max-width:1296px;margin:0 auto;padding:12px clamp(20px,4vw,48px) 18px;border-top:1px solid rgba(255,255,255,.12);
   font-size:12.5px;color:rgba(255,255,255,.5);text-align:center}
 @media(max-width:860px){.pod-in{grid-template-columns:1fr;gap:18px;text-align:center}.pod-l,.pod-c,.pod-d{text-align:center}.pod-c{white-space:normal}}
