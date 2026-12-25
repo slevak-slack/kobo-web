@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="hr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Prekid struje – Telegram bot | KOBO</title>
+<meta name="description" content="Besplatne obavijesti o planiranim prekidima struje HEP ODS-a za vašu adresu, putem Telegrama."><meta name="robots" content="noindex">
+<link rel="canonical" href="https://www.kobosavjetovanje.com/usluge/digitalni-alati/prekid-struje/">
+<meta property="og:type" content="website"><meta property="og:title" content="Prekid struje – Telegram bot | KOBO">
+<meta property="og:description" content="Besplatne obavijesti o planiranim prekidima struje HEP ODS-a za vašu adresu, putem Telegrama."><meta property="og:url" content="https://www.kobosavjetovanje.com/usluge/digitalni-alati/prekid-struje/">
+<meta property="og:image" content="https://www.kobosavjetovanje.com/assets/hero.webp"><meta property="og:locale" content="hr_HR">
+<link rel="icon" href="../../../assets/logo.webp">
+<meta name="theme-color" content="#5B0F00">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../../stil.css">
+</head><body>
+<header class="zag"><div class="zag-in">
+  <a class="logo" href="../../../"><img src="../../../assets/logo.webp" alt="KOBO" width="44" height="44"></a>
+  <nav class="nav" id="nav"><a href="../../../">Početna</a><a href="../../../o-nama/">O nama</a><div class="nav-pod"><button type="button" aria-haspopup="true">Usluge<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-menu"><a href="../../../usluge/procjene/" class="">Procjene</a><a href="../../../usluge/etaziranje/" class="">Etažiranje</a><a href="../../../usluge/snimanje-iz-zraka/" class="">Snimanje iz zraka</a><a href="../../../usluge/360-virtualne-setnje/" class="">360 virtualne šetnje</a></div></div><a href="../../../cjenik-usluga/">Cjenik usluga</a><a href="../../../kontakt/">Kontakt</a><div class="nav-pod akt desno"><button type="button" aria-haspopup="true">Korisno<svg viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav-menu"><a href="../../../usluge/digitalni-alati/" class="">Digitalni alati</a><a href="../../../usluge/digitalni-alati/prekid-struje/" class="pod2 akt">Prekid struje</a><a href="../../../usluge/digitalni-alati/trgovine-nedjeljom/" class="pod2 ">Trgovine nedjeljom</a><a href="../../../linkovi/" class="">Linkovi</a></div></div><a href="../../../english/" lang=en>EN</a><a href="../../../deutsch/" lang=de>DE</a></nav>
+  <a class="zag-tel" href="tel:+385981932273" aria-label="Nazovi"><svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></a>
+  <button class="hamb" id="hamb" type="button" aria-label="Izbornik" aria-expanded="false"><span></span><span></span><span></span></button>
+</div></header>
+<main class="sadrzaj">
+<div class="blok" id="b1" data-blok="01_uvod">
+<section class="panel ph" style="background-image:linear-gradient(100deg,rgba(25,8,6,.93) 0%,rgba(91,15,0,.82) 50%,rgba(70,14,8,.55) 100%),url('../../../assets/ph_struja.webp')">
+  <div class="ph-in reveal">
+    <div class="eyebrow">Digitalni alati · Prekid struje · besplatno</div>
+    <h1>Prekid struje – <em>Telegram bot</em></h1>
+    <p class="lead"><b>@prekidstruje_bot</b> je besplatan Telegram bot koji prati službene objave HEP ODS-a (Operator distribucijskog sustava) o planiranim prekidima isporuke električne energije i o prijavljenim kvarovima na mreži. Kad se neka objava odnosi na adresu koju ste upisali, bot vam automatski pošalje poruku u Telegram.</p>
+    <p class="lead">Ne morate pratiti web-stranice HEP-a niti znati kojem distribucijskom području pripadate. Dovoljno je jednom upisati mjesto, ulicu i kućni broj.</p>
+    <div class="akcije"><a class="btn btn-crvena" href="https://t.me/prekidstruje_bot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3-20 8 7 2.5M22 3l-4 18-9-7.5M22 3 9 13.5V20l3.5-3.5"/></svg> Otvori @prekidstruje_bot</a></div>
+  </div>
+</section>
+</div>
+<div class="blok" id="b2" data-blok="02_kako_radi">
+<style>:where(#b2) .kr .tri{grid-template-columns:repeat(4,1fr)}
+:where(#b2) .kr .kartica{display:flex;flex-direction:column;gap:12px}
+:where(#b2) .kr .kartica h3{font-size:18px;margin:0}
+:where(#b2) .kr .kartica p{font-size:14.5px}
+:where(#b2) .privatnost{margin-top:26px}
+@media(max-width:1000px){:where(#b2) .kr .tri{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:560px){:where(#b2) .kr .tri{grid-template-columns:1fr}}</style>
+<section class="panel sek siva kr">
+  <div class="sek-glava reveal"><div class="eyebrow">Kako radi</div><h2 class="naslov">Obavijest stiže sama</h2></div>
+  <div class="tri">
+    <div class="kartica reveal"><div class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg></div><h3>Svakih ~25 minuta</h3><p>Bot pregledava sve distribucijske jedinice HEP ODS-a u cijeloj Hrvatskoj.</p></div>
+    <div class="kartica reveal"><div class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12z"/><circle cx="12" cy="10" r="2.5"/></svg></div><h3>Vaša adresa</h3><p>Za svaku vašu adresu uspoređuje objavljene prekide: mjesto, ulicu i raspon kućnih brojeva.</p></div>
+    <div class="kartica reveal"><div class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8a6 6 0 0 1 12 0c0 7 3 9 3 9H3s3-2 3-9"/><path d="M10 21a2 2 0 0 0 4 0"/></svg></div><h3>Jedna poruka</h3><p>Čim pronađe podudaranje, šalje vam obavijest, i to svaku najavu samo jednom.</p></div>
+    <div class="kartica reveal"><div class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></div><h3>Unaprijed</h3><p>Kod planiranih radova obavijest u pravilu stiže nekoliko dana unaprijed; kod <b>kvara</b> tijekom sanacije, kad struje najčešće već nema.</p></div>
+  </div>
+  <div class="istak privatnost reveal"><div class="ik"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+    <div><b>Važno – privatnost</b><p>Prilikom korištenja ne ostavljate nikakve osobne informacije. Ako ne želite ostaviti kućnu adresu u obliku ulica + broj, dovoljno je navesti ulicu pa ćete dobivati obavijesti za cijelu ulicu. Bot sprema samo vaš Telegram ID kako bi znao kamo poslati obavijest. Ne zna ni tko ste ni gdje ste, a vi na vrijeme dobivate informaciju.</p></div></div>
+</section>
+</div>
+<div class="blok" id="b3" data-blok="03_upute">
+<style>:where(#b3) .up{display:grid;grid-template-columns:1.5fr 1fr;gap:40px;align-items:start}
+:where(#b3) .up .korak p a{color:var(--crvena);text-decoration:underline;text-underline-offset:2px}
+:where(#b3) .up .korak ul{margin:6px 0 0 18px;font-size:14px;color:var(--siva-tekst)}
+:where(#b3) .up code{background:#fbeceb;color:var(--crvena-tamna);padding:1px 6px;border-radius:5px;font-size:13.5px}
+:where(#b3) .qrk{position:sticky;top:10px;background:var(--tamna);color:#fff;border-radius:18px;padding:26px;text-align:center}
+:where(#b3) .qrk img{width:100%;max-width:240px;background:#fff;border-radius:14px;padding:12px;display:block;margin:0 auto 14px}
+:where(#b3) .qrk b{font-family:'Oswald';font-weight:500;font-size:20px;display:block}
+:where(#b3) .qrk span{font-size:13.5px;color:rgba(255,255,255,.72)}
+:where(#b3) .qrk .btn{margin-top:16px}
+@media(max-width:860px){:where(#b3) .up{grid-template-columns:1fr;gap:24px}
+:where(#b3) .qrk{position:static}}</style>
+<section class="panel sek">
+  <div class="sek-glava reveal"><div class="eyebrow">Upute za korištenje</div><h2 class="naslov">Četiri koraka do prve obavijesti</h2></div>
+  <div class="up">
+    <div class="koraci reveal">
+      <div class="korak"><div><h3>Instalirajte Telegram</h3><p>Telegram je besplatna aplikacija za razmjenu poruka:</p>
+        <ul><li><a href="https://play.google.com/store/apps/details?id=org.telegram.messenger" target="_blank" rel="noopener">Android – Google Play</a></li>
+        <li><a href="https://apps.apple.com/us/app/telegram-messenger/id686449807" target="_blank" rel="noopener">iPhone / iPad – App Store</a></li>
+        <li><a href="https://telegram.org/apps" target="_blank" rel="noopener">Računalo – telegram.org/apps</a> (Windows, macOS, Linux)</li></ul>
+        <p style="margin-top:6px">Pri prvom pokretanju Telegram traži broj mobitela radi registracije (jednokratno, SMS kod).</p></div></div>
+      <div class="korak"><div><h3>Otvorite bota i pokrenite ga</h3><p>U tražilicu Telegrama upišite <b>@prekidstruje_bot</b> i odaberite ga iz rezultata. Provjerite da je naziv točan i da ima crveno-bijelu ikonu munje. Možete koristiti i QR kod. Zatim pritisnite <b>START</b> na dnu ekrana (ili pošaljite <code>/start</code>).</p></div></div>
+      <div class="korak"><div><h3>Prihvatite uvjete korištenja</h3><p>Bot prikazuje kratke uvjete (neslužbena usluga, podaci s hep.hr, besplatno uz povremenu reklamnu poruku). Pritisnite „✅ Prihvaćam” za nastavak.</p></div></div>
+      <div class="korak"><div><h3>Upišite svoju adresu</h3><p>Bot vas vodi kroz tri pitanja, na svako odgovorite jednom porukom:</p>
+        <ul><li><b>Mjesto / grad</b> – npr. Osijek</li><li><b>Ulica</b> – samo naziv, bez broja, npr. Ilirska</li><li><b>Kućni broj</b> – npr. 93; za cijelu ulicu pošaljite <code>-</code></li></ul>
+        <p style="margin-top:6px">Bot potvrđuje što prati i javlja se čim HEP objavi prekid za tu adresu.</p></div></div>
+    </div>
+    <div class="qrk reveal">
+      <img src="../../../assets/qr_telegram.webp" alt="QR kod @prekidstruje_bot">
+      <b>Skenirajte i pokrenite</b><span>Isti bot, bez upisivanja u tražilicu.</span><br>
+      <a class="btn btn-crvena" href="https://t.me/prekidstruje_bot" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m22 3-20 8 7 2.5M22 3l-4 18-9-7.5M22 3 9 13.5V20l3.5-3.5"/></svg> Otvori u Telegramu</a>
+    </div>
+  </div>
+</section>
+</div>
+<div class="blok" id="b4" data-blok="04_naredbe_uvjeti">
+<style>:where(#b4) .nu{display:grid;grid-template-columns:1fr 1fr;gap:26px;align-items:start}
+:where(#b4) .nar{display:grid;gap:8px}
+:where(#b4) .nar div{display:flex;gap:14px;align-items:baseline;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:10px;padding:10px 14px;font-size:14px}
+:where(#b4) .nar code{flex:none;width:76px;font-family:ui-monospace,Menlo,Consolas,monospace;color:#ff8f86;font-weight:600}
+:where(#b4) .poruka{background:#17212b;border-radius:16px;padding:16px;max-width:460px}
+:where(#b4) .poruka .mjeh{background:#182533;border:1px solid #2b5278;border-radius:14px 14px 14px 4px;padding:14px 16px;color:#e9eef3;font-size:14px;line-height:1.55}
+:where(#b4) .poruka .mjeh b{color:#fff}
+:where(#b4) .poruka .mjeh .r{display:block;margin-top:2px}
+:where(#b4) .poruka .vr{text-align:right;font-size:11px;color:#6d8399;margin-top:4px}
+:where(#b4) .uv{list-style:none;display:grid;gap:8px;margin-top:28px}
+:where(#b4) .uv li{font-size:13.5px;color:rgba(255,255,255,.72);padding-left:18px;position:relative}
+:where(#b4) .uv li:before{content:"–";position:absolute;left:0;color:#ff8f86}
+:where(#b4) .sek.tamna h3.mali{font-size:18px;text-transform:uppercase;letter-spacing:1px;margin-bottom:14px}
+@media(max-width:860px){:where(#b4) .nu{grid-template-columns:1fr}}</style>
+<section class="panel sek tamna">
+  <div class="nu">
+    <div class="reveal">
+      <h3 class="mali">Naredbe</h3>
+      <div class="nar">
+        <div><code>/start</code>Pokretanje bota, prihvaćanje uvjeta i upis prve adrese</div>
+        <div><code>/dodaj</code>Dodavanje još jedne adrese (do 10 po korisniku)</div>
+        <div><code>/adrese</code>Popis vaših adresa; klik na adresu ju briše</div>
+        <div><code>/obrisi</code>Brisanje svih vaših adresa i podataka</div>
+        <div><code>/uvjeti</code>Ponovni prikaz uvjeta korištenja</div>
+        <div><code>/pomoc</code>Kratke upute i popis naredbi</div>
+      </div>
+    </div>
+    <div class="reveal">
+      <h3 class="mali">Izgled obavijesti</h3>
+      <div class="poruka"><div class="mjeh">
+        <b>⚡ NAJAVA PLANIRANOG PREKIDA STRUJE</b><span class="r">📍 Ilirska 93, Osijek</span><br>
+        HEP ODS najavio je planirani prekid isporuke struje zbog radova na mreži za vašu adresu. U navedenom terminu struje neće biti.<br><br>
+        <span class="r">📅 12.09.2026. &nbsp; 🕗 08:00 – 13:00</span>
+        <span class="r">🏘 Mjesto: OSIJEK</span>
+        <span class="r">🛣 Ulice: Ilirska, Vukovarska (parni brojevi)</span>
+        <span class="r">🔧 Radovi: planirani</span>
+        <span class="r">🔗 poveznica na hep.hr</span>
+      </div><div class="vr">08:14 ✓✓</div></div>
+    </div>
+  </div>
+  <div class="reveal">
+    <ul class="uv">
+      <li><b style="color:#fff">Uvjeti korištenja – sažetak.</b> Usluga je neslužbena: podatke objavljuje HEP ODS, bot ih samo prosljeđuje. Mjerodavan je hep.hr/ods/bez-struje.</li>
+      <li>Autor ne odgovara za pogrešnu, nepotpunu, zakašnjelu ili izostalu obavijest. Bot ne zamjenjuje HEP ODS ni hitne službe.</li>
+      <li>Spremaju se samo mjesto, ulica i kućni broj koje upišete, isključivo radi usporedbe s objavama. Naredba /obrisi u svakom trenutku briše sve vaše podatke.</li>
+      <li>Korištenje je potpuno besplatno, uz reklamnu poruku autora najviše jednom mjesečno.</li>
+      <li>Usluga se pruža „kakva jest”, bez jamstva dostupnosti i točnosti.</li>
+    </ul>
+  </div>
+</section>
+</div>
+</main>
+<footer class="pod"><div class="pod-in">
+  <div class="pod-l"><span class="pod-ozn">Ured za stranke</span><br><b>KOBO</b>, vl. Stjepan Levak<br>Hrvatske Republike 43, 31000 Osijek<br><span>dolazak uz dogovoreni termin</span></div>
+  <div class="pod-c"><a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a><br><a href="mailto:kobosavjetovanje@gmail.com">kobosavjetovanje@gmail.com</a><br><a href="../../../kontakt/">Kontakt →</a></div>
+  <div class="pod-d"><span class="pod-ozn">Korisno</span><br><span class="pod-kor"><a href="../../../usluge/digitalni-alati/">Digitalni alati</a> · <a href="../../../usluge/digitalni-alati/prekid-struje/">Prekid struje</a> · <a href="../../../usluge/digitalni-alati/trgovine-nedjeljom/">Trgovine nedjeljom</a> · <a href="../../../linkovi/">Linkovi</a></span></div>
+</div><div class="pod-mal">© 2026 KOBO · Sva prava pridržana<br>Usluge pružaju Obrt KOBO, vl. Stjepan Levak i Samostalna djelatnost sudskog vještaka Stjepan Levak (sjedište Ilirska 93, Osijek)</div></footer>
+<script src="../../../web.js" defer></script>
+</body></html>
