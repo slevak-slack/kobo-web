@@ -142,6 +142,7 @@ body{padding:0;background:#fff}
 .nav-menu a.pod2.akt{color:var(--crvena)}
 :where(html.tamno) .nav-menu a.pod2.akt{color:#da7777}
 .nav-jez{display:inline-flex;align-items:center;gap:2px}
+.nav-hr{font-size:.72em;font-weight:500;letter-spacing:.3px;opacity:.6;margin-left:1px}
 .nav-jez>a[lang]{border-radius:8px;font-family:'Oswald';letter-spacing:1px;font-size:14px;padding:8px 7px;display:inline-flex;align-items:center}
 .nav-jez>a[lang] .zastava{width:28px;height:19px;border-radius:3px;box-shadow:0 0 0 1px rgba(0,0,0,.18);display:block}
 .nav-jez>a[lang]:hover .zastava{box-shadow:0 0 0 2px var(--crvena)}
