@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('kobo-tema')==='tamno')document.documentElement.classList.add('tamno')}catch(e){}</script>
-<link rel="stylesheet" href="./stil.css?v=202612261126">
+<link rel="stylesheet" href="./stil.css?v=202612261144">
 </head><body>
 <header class="zag"><div class="zag-in">
   <a class="logo" href="./"><img class="l-s" src="./assets/logo_proziran.webp" alt="KOBO" width="44" height="44"><img class="l-t" src="./assets/logo_tamno.webp" alt="KOBO" width="44" height="44"></a>
@@ -173,43 +173,134 @@
   </div>
 </section>
 </div>
-<div class="blok" id="b4" data-blok="04_kako_do_procjene">
-<style>:where(#b4) .kp{background:var(--svijetla);padding:50px clamp(22px,5vw,64px)}
-:where(html.tamno) :where(#b4) .kp{background:#231f1d}
-:where(#b4) .kp .glava{margin-bottom:26px}
-:where(#b4) .koraci{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:k}
-:where(#b4) .korak{display:block;background:#fff;border:1px solid var(--rub);border-radius:16px;padding:22px 20px;position:relative}
-:where(html.tamno) :where(#b4) .korak{background:#1b1b1b;border:1px solid #2b2623}
-:where(#b4) .korak:before{counter-increment:k;content:counter(k);font-family:'Oswald';font-weight:500;font-size:15px;color:#fff;background:var(--crvena);
+<div class="blok" id="b4" data-blok="04_recenzije">
+<style>:where(#b4) .rz{background:#fff;padding:50px clamp(22px,5vw,64px)}
+:where(html.tamno) :where(#b4) .rz{background:#1b1b1b}
+:where(#b4) .rz-wrap{display:grid;grid-template-columns:280px 1fr;gap:28px;align-items:start}
+:where(#b4) .rz-wrap>*{min-width:0}
+:where(#b4) .rz-sazetak{background:var(--svijetla);border:1px solid var(--rub);border-radius:16px;padding:26px 24px;text-align:center;position:sticky;top:90px}
+:where(html.tamno) :where(#b4) .rz-sazetak{background:#231f1d;border:1px solid #2b2623}
+:where(#b4) .rz-g{display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--siva-tekst)}
+:where(html.tamno) :where(#b4) .rz-g{color:#abacae}
+:where(#b4) .rz-g svg{width:22px;height:22px}
+:where(#b4) .rz-ocjena{font-family:'Oswald';font-weight:500;font-size:64px;line-height:1;margin:14px 0 6px;color:var(--tamna)}
+:where(html.tamno) :where(#b4) .rz-ocjena{color:#d9d9d9}
+:where(#b4) .rz-zv{display:inline-flex;gap:3px}
+:where(#b4) .rz-zv svg{width:22px;height:22px;fill:#FBBC04}
+:where(html.tamno) :where(#b4) .rz-zv svg{fill:#fcd154}
+:where(#b4) .rz-broj{font-size:14px;color:var(--siva-tekst);margin-top:8px}
+:where(html.tamno) :where(#b4) .rz-broj{color:#abacae}
+:where(#b4) .rz-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:18px;width:100%;padding:11px 14px;border-radius:999px;
+  background:var(--crvena);color:#fff;font-weight:600;font-size:14px;transition:background .2s}
+:where(#b4) .rz-btn:hover{background:var(--crvena-tamna);color:#fff}
+:where(#b4) .rz-btn svg{width:16px;height:16px}
+:where(#b4) .rz-mreza{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+:where(#b4) .rz-kar{background:#fff;border:1px solid var(--rub);border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:12px;position:relative}
+:where(html.tamno) :where(#b4) .rz-kar{background:#1b1b1b;border:1px solid #2b2623}
+:where(#b4) .rz-kar:after{content:"\201D";position:absolute;right:16px;top:2px;font-family:Georgia,serif;font-size:64px;line-height:1;color:var(--crvena);opacity:.14}
+:where(html.tamno) :where(#b4) .rz-kar:after{color:#da7777}
+:where(#b4) .rz-kar .zv svg{width:16px;height:16px;fill:#FBBC04}
+:where(html.tamno) :where(#b4) .rz-kar .zv svg{fill:#fcd154}
+:where(#b4) .rz-kar p{font-size:14.5px;line-height:1.55;color:var(--tamna);flex:1;margin:0}
+:where(html.tamno) :where(#b4) .rz-kar p{color:#d9d9d9}
+:where(#b4) .rz-tko{display:flex;align-items:center;gap:10px;border-top:1px solid var(--rub);padding-top:12px}
+:where(html.tamno) :where(#b4) .rz-tko{border-top:1px solid #2b2623}
+:where(#b4) .rz-av{width:36px;height:36px;border-radius:50%;display:grid;place-items:center;color:#fff;font-weight:600;font-size:15px;flex:none}
+:where(#b4) .rz-tko b{display:block;font-size:14px;font-weight:600}
+:where(#b4) .rz-tko small{display:block;font-size:12.5px;color:var(--siva-tekst)}
+:where(html.tamno) :where(#b4) .rz-tko small{color:#abacae}
+:where(#b4) .rz-tko .gi{margin-left:auto;width:18px;height:18px;flex:none}
+:where(#b4) .rz-tocke{display:none}
+@media(max-width:1100px){:where(#b4) .rz-mreza{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){:where(#b4) .rz-wrap{grid-template-columns:1fr}
+:where(#b4) .rz-sazetak{position:static;display:grid;grid-template-columns:auto 1fr;gap:4px 18px;text-align:left;align-items:center;padding:20px}
+:where(#b4) .rz-sazetak .rz-g{grid-column:1/-1}
+:where(#b4) .rz-ocjena{grid-row:span 2;margin:4px 0 0;font-size:56px}
+:where(#b4) .rz-broj{margin:0}
+:where(#b4) .rz-btn{grid-column:1/-1;margin-top:10px}}
+@media(max-width:640px){:where(#b4) .rz{padding:40px 18px}
+:where(#b4) .rz-mreza{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px;margin:0 -18px;padding:2px 18px 10px;scrollbar-width:none}
+:where(#b4) .rz-mreza::-webkit-scrollbar{display:none}
+:where(#b4) .rz-kar{flex:0 0 84%;scroll-snap-align:center}
+:where(#b4) .rz-tocke{display:flex;justify-content:center;gap:6px;margin-top:6px}}
+:where(#b4) .rz-tocke i{width:7px;height:7px;border-radius:50%;background:var(--rub);transition:background .2s,width .2s}
+:where(html.tamno) :where(#b4) .rz-tocke i{background:#2b2623}
+:where(#b4) .rz-tocke i.on{background:var(--crvena);width:18px;border-radius:4px}</style>
+<section class="panel rz" id="recenzije">
+  <div class="glava reveal" style="margin-bottom:26px"><div class="eyebrow">Recenzije</div><h2 class="naslov">Što kažu naši klijenti</h2>
+    <p class="podnaslov" style="max-width:620px">Sve 23 ocjene na Google kartama imaju pet zvjezdica. Evo nekoliko posljednjih.</p></div>
+  <div class="rz-wrap">
+    <div class="rz-sazetak reveal">
+      <div class="rz-g"><svg viewBox="0 0 48 48" aria-hidden="true"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg>Google recenzije</div>
+      <div class="rz-ocjena">5,0</div>
+      <div class="rz-zv" aria-label="5 od 5 zvjezdica"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div>
+      <div class="rz-broj">23 recenzije · sve s 5 zvjezdica</div>
+      <a class="rz-btn" href="https://maps.google.com/?cid=9926281961384337208" target="_blank" rel="noopener">Sve recenzije na Googleu <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M7 17 17 7M8 7h9v9"/></svg></a>
+    </div>
+    <div>
+      <div class="rz-mreza">
+        <div class="rz-kar reveal"><div class="zv"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div><p>Procjena mi je bila od velike pomoći u planiranju daljnjih koraka vezanih uz prodaju nekretnine.</p>
+          <div class="rz-tko"><span class="rz-av" style="background:#7B1FA2">M</span><div><b>Márta R.</b><small>srpanj 2026.</small></div><svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div></div>
+        <div class="rz-kar reveal"><div class="zv"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div><p>Procjembeni elaborati izuzetno brzo i kvalitetno odrađeni. Nadam se ponovnoj suradnji.</p>
+          <div class="rz-tko"><span class="rz-av" style="background:#00897B">M</span><div><b>Mira K.</b><small>studeni 2025.</small></div><svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div></div>
+        <div class="rz-kar reveal"><div class="zv"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div><p>Stjepan je odličan! Brz u izvedbi, dostupan i profesionalan. Moja preporuka.</p>
+          <div class="rz-tko"><span class="rz-av" style="background:#C2185B">S</span><div><b>Sandra V.</b><small>travanj 2025.</small></div><svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div></div>
+        <div class="rz-kar reveal"><div class="zv"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div><p>Nakon višestrukog iskustva s tvrtkom KOBO, od mene samo pohvale i preporuke! Gospodin Levak je iznimno brz, što nam je u određenim situacijama bilo jako bitno…</p>
+          <div class="rz-tko"><span class="rz-av" style="background:#1565C0">L</span><div><b>Lidija B.</b><small>travanj 2025.</small></div><svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div></div>
+        <div class="rz-kar reveal"><div class="zv"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div><p>Vrlo smo zadovoljni brzinom i kvalitetom odrađenog posla.</p>
+          <div class="rz-tko"><span class="rz-av" style="background:#EF6C00">M</span><div><b>Marijela</b><small>svibanj 2025.</small></div><svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div></div>
+        <div class="rz-kar reveal"><div class="zv"><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg><svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 6.1 6.6.8-4.9 4.6 1.3 6.5L12 17.3 6.1 20.5l1.3-6.5L2.5 9.4l6.6-.8z"/></svg></div><p>Vrlo profesionalni, ugodni za suradnju, sve preporuke i pohvale.</p>
+          <div class="rz-tko"><span class="rz-av" style="background:#558B2F">K</span><div><b>Kaja V.</b><small>travanj 2025.</small></div><svg class="gi" viewBox="0 0 48 48" aria-label="Google"><path fill="#FFC107" d="M43.6 20.1H42V20H24v8h11.3C33.7 32.7 29.2 36 24 36c-6.6 0-12-5.4-12-12s5.4-12 12-12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 13 4 4 13 4 24s9 20 20 20 20-9 20-20c0-1.3-.1-2.6-.4-3.9z"/><path fill="#FF3D00" d="m6.3 14.7 6.6 4.8C14.7 15.1 19 12 24 12c3.1 0 5.8 1.2 7.9 3.1l5.7-5.7C34 6.1 29.3 4 24 4 16.3 4 9.7 8.3 6.3 14.7z"/><path fill="#4CAF50" d="M24 44c5.2 0 9.9-2 13.4-5.2l-6.2-5.2C29.2 35.1 26.7 36 24 36c-5.2 0-9.6-3.3-11.3-7.9l-6.5 5C9.5 39.6 16.2 44 24 44z"/><path fill="#1976D2" d="M43.6 20.1H42V20H24v8h11.3c-.8 2.2-2.2 4.2-4.1 5.6l6.2 5.2C37 39.2 44 34 44 24c0-1.3-.1-2.6-.4-3.9z"/></svg></div></div>
+      </div>
+      <div class="rz-tocke" aria-hidden="true"></div>
+    </div>
+  </div>
+</section>
+<script>
+(function(){var s=document.currentScript.previousElementSibling,m=s.querySelector('.rz-mreza'),t=s.querySelector('.rz-tocke');if(!m||!t)return;
+var k=m.children,n=k.length,i;for(i=0;i<n;i++)t.appendChild(document.createElement('i'));
+function upd(){var b=m.getBoundingClientRect(),c=b.left+b.width/2,best=0,d=1e9;for(var j=0;j<n;j++){var r=k[j].getBoundingClientRect(),x=Math.abs(r.left+r.width/2-c);if(x<d){d=x;best=j}}
+for(j=0;j<n;j++)t.children[j].className=j==best?'on':''}
+m.addEventListener('scroll',upd,{passive:true});upd();})();
+</script>
+</div>
+<div class="blok" id="b5" data-blok="05_kako_do_procjene">
+<style>:where(#b5) .kp{background:var(--svijetla);padding:50px clamp(22px,5vw,64px)}
+:where(html.tamno) :where(#b5) .kp{background:#231f1d}
+:where(#b5) .kp .glava{margin-bottom:26px}
+:where(#b5) .koraci{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;counter-reset:k}
+:where(#b5) .korak{display:block;background:#fff;border:1px solid var(--rub);border-radius:16px;padding:22px 20px;position:relative}
+:where(html.tamno) :where(#b5) .korak{background:#1b1b1b;border:1px solid #2b2623}
+:where(#b5) .korak:before{counter-increment:k;content:counter(k);font-family:'Oswald';font-weight:500;font-size:15px;color:#fff;background:var(--crvena);
   width:34px;height:34px;border-radius:50%;display:grid;place-items:center;margin-bottom:14px}
-:where(#b4) .korak h3{font-family:'Noto Sans';font-weight:600;font-size:16px;margin-bottom:6px}
-:where(#b4) .korak p{font-size:14px;color:var(--siva-tekst);line-height:1.5}
-:where(html.tamno) :where(#b4) .korak p{color:#abacae}
-:where(#b4) .kp-dno{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}
-:where(#b4) .dokum{background:#fff;border:1px solid var(--rub);border-radius:16px;padding:22px 24px}
-:where(html.tamno) :where(#b4) .dokum{background:#1b1b1b;border:1px solid #2b2623}
-:where(#b4) .dokum h3,:where(#b4) .vj h3{font-size:18px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px}
-:where(#b4) .dokum ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
-:where(#b4) .dokum li{display:flex;gap:9px;font-size:14px;line-height:1.45}
-:where(#b4) .dokum li svg{width:18px;height:18px;flex:none;color:var(--crvena);margin-top:1px}
-:where(html.tamno) :where(#b4) .dokum li svg{color:#da7777}
-:where(#b4) .dokum .nap{margin-top:14px;font-size:13.5px;color:var(--siva-tekst)}
-:where(html.tamno) :where(#b4) .dokum .nap{color:#abacae}
-:where(#b4) .vj{background:var(--tamna);color:#fff;border-radius:16px;padding:22px;display:flex;gap:20px;align-items:center}
-:where(#b4) .vj img{width:118px;height:118px;border-radius:50%;object-fit:cover;flex:none;border:3px solid rgba(255,255,255,.18)}
-:where(#b4) .vj h3{margin-bottom:2px}
-:where(#b4) .vj .tit{font-size:13.5px;color:#ffb4ad}
-:where(#b4) .vj p{font-size:14px;color:rgba(255,255,255,.75);margin-top:10px;line-height:1.5}
-:where(#b4) .vj a{color:#fff;font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center;margin-top:10px}
-:where(#b4) .vj a svg{width:16px;height:16px}
-:where(#b4) .vj a:hover{color:#ff8f86}
-@media(max-width:980px){:where(#b4) .koraci{grid-template-columns:repeat(2,1fr)}
-:where(#b4) .kp-dno{grid-template-columns:1fr}}
-@media(max-width:560px){:where(#b4) .koraci{grid-template-columns:1fr;gap:10px}
-:where(#b4) .korak{padding:16px 18px;display:grid;grid-template-columns:34px 1fr;column-gap:14px}
-:where(#b4) .korak:before{margin:0;grid-row:span 2}
-:where(#b4) .dokum ul{grid-template-columns:1fr}
-:where(#b4) .vj{flex-direction:column;text-align:center}}</style>
+:where(#b5) .korak h3{font-family:'Noto Sans';font-weight:600;font-size:16px;margin-bottom:6px}
+:where(#b5) .korak p{font-size:14px;color:var(--siva-tekst);line-height:1.5}
+:where(html.tamno) :where(#b5) .korak p{color:#abacae}
+:where(#b5) .kp-dno{display:grid;grid-template-columns:1.25fr 1fr;gap:16px;margin-top:16px}
+:where(#b5) .dokum{background:#fff;border:1px solid var(--rub);border-radius:16px;padding:22px 24px}
+:where(html.tamno) :where(#b5) .dokum{background:#1b1b1b;border:1px solid #2b2623}
+:where(#b5) .dokum h3,:where(#b5) .vj h3{font-size:18px;text-transform:uppercase;letter-spacing:.5px;margin-bottom:12px}
+:where(#b5) .dokum ul{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:1fr 1fr;gap:8px 18px}
+:where(#b5) .dokum li{display:flex;gap:9px;font-size:14px;line-height:1.45}
+:where(#b5) .dokum li svg{width:18px;height:18px;flex:none;color:var(--crvena);margin-top:1px}
+:where(html.tamno) :where(#b5) .dokum li svg{color:#da7777}
+:where(#b5) .dokum .nap{margin-top:14px;font-size:13.5px;color:var(--siva-tekst)}
+:where(html.tamno) :where(#b5) .dokum .nap{color:#abacae}
+:where(#b5) .vj{background:var(--tamna);color:#fff;border-radius:16px;padding:22px;display:flex;gap:20px;align-items:center}
+:where(#b5) .vj img{width:118px;height:118px;border-radius:50%;object-fit:cover;flex:none;border:3px solid rgba(255,255,255,.18)}
+:where(#b5) .vj h3{margin-bottom:2px}
+:where(#b5) .vj .tit{font-size:13.5px;color:#ffb4ad}
+:where(#b5) .vj p{font-size:14px;color:rgba(255,255,255,.75);margin-top:10px;line-height:1.5}
+:where(#b5) .vj a{color:#fff;font-weight:600;font-size:14px;display:inline-flex;gap:6px;align-items:center;margin-top:10px}
+:where(#b5) .vj a svg{width:16px;height:16px}
+:where(#b5) .vj a:hover{color:#ff8f86}
+@media(max-width:980px){:where(#b5) .koraci{grid-template-columns:repeat(2,1fr)}
+:where(#b5) .kp-dno{grid-template-columns:1fr}}
+@media(max-width:560px){:where(#b5) .koraci{grid-template-columns:1fr;gap:10px}
+:where(#b5) .korak{padding:16px 18px;display:grid;grid-template-columns:34px 1fr;column-gap:14px}
+:where(#b5) .korak:before{margin:0;grid-row:span 2}
+:where(#b5) .dokum ul{grid-template-columns:1fr}
+:where(#b5) .vj{flex-direction:column;text-align:center}}</style>
 <section class="panel kp">
   <div class="glava reveal"><div class="eyebrow">Kako do procjene</div><h2 class="naslov">Četiri koraka, bez nepoznanica</h2>
     <p class="podnaslov" style="max-width:620px">Prvi put naručujete procjenu? Ovo vas čeka od upita do gotovog elaborata.</p></div>
@@ -241,41 +332,41 @@
   </div>
 </section>
 </div>
-<div class="blok" id="b5" data-blok="05_upit">
-<style>:where(#b5) .bu{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}
-:where(#b5) .bu .uz{display:grid;gap:14px;color:var(--siva-tekst);font-size:15px}
-:where(html.tamno) :where(#b5) .bu .uz{color:#abacae}
-:where(#b5) .bu .uz li{display:flex;gap:12px;align-items:flex-start;list-style:none}
-:where(#b5) .bu .uz li svg{width:20px;height:20px;color:var(--crvena);flex:none;margin-top:2px}
-:where(html.tamno) :where(#b5) .bu .uz li svg{color:#da7777}
-:where(#b5) .bu form{background:#fff;border:1px solid var(--rub);border-radius:16px;padding:26px;display:grid;gap:16px;box-shadow:0 14px 30px rgba(91,15,0,.06)}
-:where(html.tamno) :where(#b5) .bu form{background:#1b1b1b;border:1px solid #2b2623}
-:where(#b5) .bu .red{display:grid;grid-template-columns:1fr 1fr;gap:16px}
-:where(#b5) .bu label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--siva-tekst);letter-spacing:.2px}
-:where(html.tamno) :where(#b5) .bu label{color:#abacae}
-:where(#b5) .bu label b{color:var(--crvena);font-weight:600}
-:where(html.tamno) :where(#b5) .bu label b{color:#da7777}
-:where(#b5) .bu input,:where(#b5) .bu textarea,:where(#b5) .bu select{font:400 16px 'Noto Sans',sans-serif;color:var(--tamna);border:1.5px solid var(--rub);border-radius:12px;padding:12px 14px;background:var(--svijetla);width:100%;transition:border-color .15s,background .15s}
-:where(html.tamno) :where(#b5) .bu input,:where(html.tamno) :where(#b5) .bu textarea,:where(html.tamno) :where(#b5) .bu select{color:#d9d9d9;border:1.5px solid #2b2623;background:#231f1d}
-:where(#b5) .bu input:focus,:where(#b5) .bu textarea:focus,:where(#b5) .bu select:focus{outline:0;border-color:var(--crvena);background:#fff}
-:where(html.tamno) :where(#b5) .bu input:focus,:where(html.tamno) :where(#b5) .bu textarea:focus,:where(html.tamno) :where(#b5) .bu select:focus{background:#1b1b1b}
-:where(#b5) .bu select{appearance:auto;height:50px}
-:where(#b5) .bu textarea{min-height:130px;resize:vertical}
-:where(#b5) .bu .priv{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;line-height:1.45}
-:where(#b5) .bu .priv input{width:18px;height:18px;flex:none;margin-top:1px;accent-color:var(--crvena)}
-:where(#b5) .bu .med{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
-:where(#b5) .bu .dno{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
-:where(#b5) .bu button{border:0;cursor:pointer;font-family:inherit}
-:where(#b5) .bu button:disabled{opacity:.6;cursor:wait;transform:none}
-:where(#b5) .bu .status{font-size:14px;font-weight:600}
-:where(#b5) .bu .status.ok{color:#1e7b3c}
-:where(html.tamno) :where(#b5) .bu .status.ok{color:#74dd96}
-:where(#b5) .bu .status.err{color:var(--crvena)}
-:where(html.tamno) :where(#b5) .bu .status.err{color:#da7777}
-:where(#b5) .bu .status a{text-decoration:underline}
-@media(max-width:860px){:where(#b5) .bu{grid-template-columns:1fr;gap:22px}
-:where(#b5) .bu .red{grid-template-columns:1fr}
-:where(#b5) .bu form{padding:20px}}</style>
+<div class="blok" id="b6" data-blok="06_upit">
+<style>:where(#b6) .bu{display:grid;grid-template-columns:.8fr 1.2fr;gap:34px;align-items:start}
+:where(#b6) .bu .uz{display:grid;gap:14px;color:var(--siva-tekst);font-size:15px}
+:where(html.tamno) :where(#b6) .bu .uz{color:#abacae}
+:where(#b6) .bu .uz li{display:flex;gap:12px;align-items:flex-start;list-style:none}
+:where(#b6) .bu .uz li svg{width:20px;height:20px;color:var(--crvena);flex:none;margin-top:2px}
+:where(html.tamno) :where(#b6) .bu .uz li svg{color:#da7777}
+:where(#b6) .bu form{background:#fff;border:1px solid var(--rub);border-radius:16px;padding:26px;display:grid;gap:16px;box-shadow:0 14px 30px rgba(91,15,0,.06)}
+:where(html.tamno) :where(#b6) .bu form{background:#1b1b1b;border:1px solid #2b2623}
+:where(#b6) .bu .red{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+:where(#b6) .bu label{display:grid;gap:6px;font-size:13px;font-weight:600;color:var(--siva-tekst);letter-spacing:.2px}
+:where(html.tamno) :where(#b6) .bu label{color:#abacae}
+:where(#b6) .bu label b{color:var(--crvena);font-weight:600}
+:where(html.tamno) :where(#b6) .bu label b{color:#da7777}
+:where(#b6) .bu input,:where(#b6) .bu textarea,:where(#b6) .bu select{font:400 16px 'Noto Sans',sans-serif;color:var(--tamna);border:1.5px solid var(--rub);border-radius:12px;padding:12px 14px;background:var(--svijetla);width:100%;transition:border-color .15s,background .15s}
+:where(html.tamno) :where(#b6) .bu input,:where(html.tamno) :where(#b6) .bu textarea,:where(html.tamno) :where(#b6) .bu select{color:#d9d9d9;border:1.5px solid #2b2623;background:#231f1d}
+:where(#b6) .bu input:focus,:where(#b6) .bu textarea:focus,:where(#b6) .bu select:focus{outline:0;border-color:var(--crvena);background:#fff}
+:where(html.tamno) :where(#b6) .bu input:focus,:where(html.tamno) :where(#b6) .bu textarea:focus,:where(html.tamno) :where(#b6) .bu select:focus{background:#1b1b1b}
+:where(#b6) .bu select{appearance:auto;height:50px}
+:where(#b6) .bu textarea{min-height:130px;resize:vertical}
+:where(#b6) .bu .priv{display:flex;gap:10px;align-items:flex-start;font-weight:400;font-size:13.5px;line-height:1.45}
+:where(#b6) .bu .priv input{width:18px;height:18px;flex:none;margin-top:1px;accent-color:var(--crvena)}
+:where(#b6) .bu .med{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+:where(#b6) .bu .dno{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+:where(#b6) .bu button{border:0;cursor:pointer;font-family:inherit}
+:where(#b6) .bu button:disabled{opacity:.6;cursor:wait;transform:none}
+:where(#b6) .bu .status{font-size:14px;font-weight:600}
+:where(#b6) .bu .status.ok{color:#1e7b3c}
+:where(html.tamno) :where(#b6) .bu .status.ok{color:#74dd96}
+:where(#b6) .bu .status.err{color:var(--crvena)}
+:where(html.tamno) :where(#b6) .bu .status.err{color:#da7777}
+:where(#b6) .bu .status a{text-decoration:underline}
+@media(max-width:860px){:where(#b6) .bu{grid-template-columns:1fr;gap:22px}
+:where(#b6) .bu .red{grid-template-columns:1fr}
+:where(#b6) .bu form{padding:20px}}</style>
 <section class="panel sek bu-sek" id="upit">
   <div class="bu">
     <div class="reveal">
@@ -344,29 +435,29 @@
 })();
 </script>
 </div>
-<div class="blok" id="b6" data-blok="06_kontakt">
-<style>:where(#b6) .ko{background:linear-gradient(120deg,var(--crvena) 0%,#a92e2d 60%,var(--bordo) 100%);color:#fff;padding:46px clamp(22px,5vw,64px)}
-:where(#b6) .ko-in{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
-:where(#b6) .ko h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
-:where(#b6) .ko p{color:rgba(255,255,255,.85)}
-:where(#b6) .ko .akc{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-:where(#b6) .ko .btn-bijela{background:#fff;color:var(--crvena-tamna)}
-:where(#b6) .ko .btn-bijela:hover{background:#fff3f2}
-:where(#b6) .ko .kartica{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:20px 22px;font-size:14px}
-:where(#b6) .ko .kartica div+div{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18)}
-:where(#b6) .ko .kartica b{display:block;font-size:15px}
-:where(#b6) .ko .kartica span{color:rgba(255,255,255,.8)}
-:where(#b6) .ko .kartica b{display:flex;align-items:center;gap:8px}
-:where(#b6) .ko .kartica b svg{width:17px;height:17px;flex:none}
-:where(#b6) .ko .kartica span{display:block;padding-left:25px}
-:where(#b6) .ko .kartica a{color:#fff;font-weight:600}
-:where(#b6) .ko .kartica .pravno{font-size:12.5px;color:rgba(255,255,255,.7);line-height:1.5}
-:where(#b6) .ko .kartica .pravno b{display:inline;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.85)}
-:where(#b6) .gradovi{margin-top:26px;display:flex;flex-wrap:wrap;gap:6px}
-:where(#b6) .gradovi span{font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.9)}
-:where(#b6) .gr-kar .gradovi{margin-top:12px}
-:where(#b6) .ko .gr-kar .gradovi span{display:inline-block;padding:4px 10px;font-size:12.5px}
-@media(max-width:820px){:where(#b6) .ko-in{grid-template-columns:1fr;gap:22px}}</style>
+<div class="blok" id="b7" data-blok="07_kontakt">
+<style>:where(#b7) .ko{background:linear-gradient(120deg,var(--crvena) 0%,#a92e2d 60%,var(--bordo) 100%);color:#fff;padding:46px clamp(22px,5vw,64px)}
+:where(#b7) .ko-in{display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+:where(#b7) .ko h2{font-size:clamp(26px,3vw,36px);margin-bottom:10px}
+:where(#b7) .ko p{color:rgba(255,255,255,.85)}
+:where(#b7) .ko .akc{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
+:where(#b7) .ko .btn-bijela{background:#fff;color:var(--crvena-tamna)}
+:where(#b7) .ko .btn-bijela:hover{background:#fff3f2}
+:where(#b7) .ko .kartica{background:rgba(255,255,255,.10);border:1px solid rgba(255,255,255,.22);border-radius:16px;padding:20px 22px;font-size:14px}
+:where(#b7) .ko .kartica div+div{margin-top:14px;padding-top:14px;border-top:1px solid rgba(255,255,255,.18)}
+:where(#b7) .ko .kartica b{display:block;font-size:15px}
+:where(#b7) .ko .kartica span{color:rgba(255,255,255,.8)}
+:where(#b7) .ko .kartica b{display:flex;align-items:center;gap:8px}
+:where(#b7) .ko .kartica b svg{width:17px;height:17px;flex:none}
+:where(#b7) .ko .kartica span{display:block;padding-left:25px}
+:where(#b7) .ko .kartica a{color:#fff;font-weight:600}
+:where(#b7) .ko .kartica .pravno{font-size:12.5px;color:rgba(255,255,255,.7);line-height:1.5}
+:where(#b7) .ko .kartica .pravno b{display:inline;font-size:12.5px;font-weight:600;color:rgba(255,255,255,.85)}
+:where(#b7) .gradovi{margin-top:26px;display:flex;flex-wrap:wrap;gap:6px}
+:where(#b7) .gradovi span{font-size:12px;padding:4px 10px;border-radius:999px;background:rgba(255,255,255,.12);color:rgba(255,255,255,.9)}
+:where(#b7) .gr-kar .gradovi{margin-top:12px}
+:where(#b7) .ko .gr-kar .gradovi span{display:inline-block;padding:4px 10px;font-size:12.5px}
+@media(max-width:820px){:where(#b7) .ko-in{grid-template-columns:1fr;gap:22px}}</style>
 <section class="panel ko">
   <div class="ko-in">
     <div class="reveal">
@@ -390,5 +481,5 @@
 </div>
 </main>
 <footer class="pod"><div class="pod-jedan">Stjepan Levak · <a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a> · © 2026 Sva prava pridržana</div></footer>
-<script src="./web.js?v=202612261126" defer></script>
+<script src="./web.js?v=202612261144" defer></script>
 </body></html>
