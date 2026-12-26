@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('kobo-tema')==='tamno')document.documentElement.classList.add('tamno')}catch(e){}</script>
-<link rel="stylesheet" href="../stil.css?v=202612261106">
+<link rel="stylesheet" href="../stil.css?v=202612261126">
 </head><body>
 <header class="zag"><div class="zag-in">
   <a class="logo" href="../"><img class="l-s" src="../assets/logo_proziran.webp" alt="KOBO" width="44" height="44"><img class="l-t" src="../assets/logo_tamno.webp" alt="KOBO" width="44" height="44"></a>
@@ -53,8 +53,7 @@
 :where(html.tamno) :where(#b2) .bkj-venn .lec{fill:#abacae}
 :where(#b2) .bkj-venn .lec.on{fill:#ffffff}
 :where(#b2) .bkj-venn .jed{font-size:20px;text-anchor:middle}
-:where(#b2) .bkj-venn .jedtx{font-size:9px;fill:#5f6368;text-anchor:middle;font-style:italic}
-:where(html.tamno) :where(#b2) .bkj-venn .jedtx{fill:#abacae}
+:where(#b2) .bkj-venn .jedkr{fill:#F7F5F4;stroke:#d9cfcc;stroke-dasharray:3 3}
 @keyframes bkjPuls{0%,100%{opacity:.45}50%{opacity:.75}}
 :where(#b2) .bkj-prek{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
 :where(#b2) .bkj-prek button{font:inherit;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:10px;padding:9px 14px 9px 10px;border-radius:999px;border:1.5px solid #ECE7E5;background:#ffffff;color:#1F1F1F;cursor:pointer;transition:border-color .3s,background .3s}
@@ -99,7 +98,7 @@
     <p class="podnaslov"><b>Mala napomena:</b> klijent može izabrati samo <b>dvije od tri</b> stvari. Ako je brzo i jeftino, ne može biti kvalitetno. Ako je kvalitetno i jeftino, ne može biti brzo. A ako je brzo i kvalitetno… pa, pogađate, ne može biti jeftino.</p>
   </div>
   <div class="bkj-mreza reveal">
-    <svg class="bkj-venn" viewBox="0 0 400 360" role="img" aria-label="Vennov dijagram: brzo, kvalitetno, jeftino. U sredini, gdje su sve tri, nalazi se samo jednorog.">
+    <svg class="bkj-venn" viewBox="0 0 400 360" role="img" aria-label="Vennov dijagram: brzo, kvalitetno, jeftino. U sredini, gdje su sve tri, nalaze se samo jednorog i KOBO.">
       <defs>
         <clipPath id="bkjCB"><circle cx="145" cy="130" r="105"/></clipPath>
         <clipPath id="bkjCK"><circle cx="255" cy="130" r="105"/></clipPath>
@@ -113,15 +112,15 @@
         <g clip-path="url(#bkjCB)"><path data-p="BJ" d="M200 120a105 105 0 1 1 0 210a105 105 0 1 1 0-210z"/></g>
         <g clip-path="url(#bkjCK)"><path data-p="KJ" d="M200 120a105 105 0 1 1 0 210a105 105 0 1 1 0-210z"/></g>
       </g>
-      <circle cx="200" cy="165" r="27" fill="#F7F5F4" stroke="#d9cfcc" stroke-dasharray="3 3"/>
+      <circle class="jedkr" cx="200" cy="166" r="31"/>
       <text class="nat" x="92" y="98">Brzo</text>
       <text class="nat" x="308" y="98">Kvalitetno</text>
       <text class="nat" x="200" y="298">Jeftino</text>
       <text class="lec" data-p="BK" x="200" y="74">SKUPO 💸</text>
       <text class="lec" data-p="BJ" x="138" y="220">FUŠ 🔧</text>
       <text class="lec" data-p="KJ" x="262" y="220">SPORO 🐌</text>
-      <text class="jed" x="200" y="166">🦄</text>
-      <text class="jedtx" x="200" y="183">sve troje</text>
+      <text class="jed" x="200" y="157">🦄</text>
+      <image href="../assets/logo_proziran.webp" x="187" y="166" width="26" height="26"><title>KOBO</title></image>
     </svg>
     <div>
       <div class="bkj-prek" role="group" aria-label="Izaberite dvije od tri">
@@ -334,5 +333,5 @@
 html.tamno [data-t="2"]{color:#abacae !important}</style>
 </main>
 <footer class="pod"><div class="pod-jedan">Stjepan Levak · <a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a> · © 2026 Sva prava pridržana</div></footer>
-<script src="../web.js?v=202612261106" defer></script>
+<script src="../web.js?v=202612261126" defer></script>
 </body></html>
