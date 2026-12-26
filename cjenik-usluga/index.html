@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('kobo-tema')==='tamno')document.documentElement.classList.add('tamno')}catch(e){}</script>
-<link rel="stylesheet" href="../stil.css?v=202612260950">
+<link rel="stylesheet" href="../stil.css?v=202612261106">
 </head><body>
 <header class="zag"><div class="zag-in">
   <a class="logo" href="../"><img class="l-s" src="../assets/logo_proziran.webp" alt="KOBO" width="44" height="44"><img class="l-t" src="../assets/logo_tamno.webp" alt="KOBO" width="44" height="44"></a>
@@ -32,78 +32,159 @@
   </div>
 </section>
 </div>
-<div class="blok" id="b2" data-blok="02_sudski_vjestak">
-<style>:where(#b2) .cj-glava{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
-:where(#b2) .cj-glava .tko{display:flex;gap:16px;align-items:center}
-:where(#b2) .cj-glava img{width:64px;height:64px;border-radius:12px;border:1px solid var(--rub);padding:4px;background:#fff}
-:where(html.tamno) :where(#b2) .cj-glava img{border:1px solid #2b2623;background:#1b1b1b}
-:where(#b2) .cj-glava h2{font-size:clamp(22px,2.6vw,30px)}
-:where(#b2) .cj-glava p{font-size:13.5px;color:var(--siva-tekst)}
-:where(html.tamno) :where(#b2) .cj-glava p{color:#abacae}
-:where(#b2) .btn-csv{border:1.5px solid var(--crvena);color:var(--crvena);padding:10px 18px;font-size:14px}
-:where(html.tamno) :where(#b2) .btn-csv{color:#da7777}
-:where(#b2) .btn-csv:hover{background:#fbeceb}
-:where(html.tamno) :where(#b2) .btn-csv:hover{background:#281b1a}
-:where(#b2) .grupe{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
-:where(#b2) .grupa{background:#fff;border:1px solid var(--rub);border-radius:16px;overflow:hidden}
-:where(html.tamno) :where(#b2) .grupa{background:#1b1b1b;border:1px solid #2b2623}
-:where(#b2) .grupa h3{font-family:'Noto Sans';font-weight:600;font-size:15px;padding:14px 18px;background:var(--svijetla);border-bottom:1px solid var(--rub);display:flex;gap:10px;align-items:center}
-:where(html.tamno) :where(#b2) .grupa h3{background:#231f1d;border-bottom:1px solid #2b2623}
-:where(#b2) .grupa h3 svg{width:18px;height:18px;color:var(--crvena);flex:none}
-:where(html.tamno) :where(#b2) .grupa h3 svg{color:#da7777}
-:where(#b2) table{width:100%;border-collapse:collapse;font-size:14.5px}
-:where(#b2) th{font-size:11.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--siva-tekst);font-weight:500;text-align:right;padding:10px 18px 6px}
-:where(html.tamno) :where(#b2) th{color:#abacae}
-:where(#b2) th:first-child{text-align:left}
-:where(#b2) td{padding:10px 18px;border-top:1px solid var(--rub);text-align:right;white-space:nowrap}
-:where(html.tamno) :where(#b2) td{border-top:1px solid #2b2623}
-:where(#b2) td:first-child{text-align:left;white-space:normal}
-:where(#b2) td.c{font-family:'Oswald';font-size:18px;font-weight:500;color:var(--crvena-tamna)}
-:where(html.tamno) :where(#b2) td.c{color:#ff5252}
-:where(#b2) td.b{color:var(--siva-tekst);font-size:13.5px}
-:where(html.tamno) :where(#b2) td.b{color:#abacae}
-:where(#b2) tr:hover td{background:#fdf6f5}
-:where(html.tamno) :where(#b2) tr:hover td{background:#241918}
-:where(#b2) .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-:where(#b2) .siroka{grid-column:1/-1}
-@media(max-width:860px){:where(#b2) .grupe{grid-template-columns:1fr}}
-@media(max-width:480px){:where(#b2) td,:where(#b2) th{padding-left:12px;padding-right:12px}
-:where(#b2) td.c{font-size:16px}}</style>
+<div class="blok" id="b2" data-blok="02_brzo_kvalitetno_jeftino">
+<style>:where(#b2) .bkj{padding-top:40px;padding-bottom:40px}
+:where(#b2) .bkj h2{font-size:clamp(26px,3.4vw,40px);margin:6px 0 10px;text-transform:uppercase;letter-spacing:.5px}
+:where(#b2) .bkj h2 span{color:var(--crvena)}
+:where(html.tamno) :where(#b2) .bkj h2 span{color:#da7777}
+:where(#b2) .bkj .podnaslov{max-width:720px}
+:where(#b2) .bkj-mreza{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:30px;align-items:center;margin-top:26px}
+:where(#b2) .bkj-venn{width:100%;max-width:420px;margin:0 auto;display:block;overflow:visible}
+:where(#b2) .bkj-venn .kr{fill:rgba(202,60,59,.07);stroke:#b3a5a1;stroke-width:2;transition:fill .5s,stroke .5s}
+:where(html.tamno) :where(#b2) .bkj-venn .kr{fill:rgba(218,119,119,0.07)}
+:where(#b2) .bkj-venn .kr.on{fill:rgba(202,60,59,.20);stroke:#CA3C3B}
+:where(html.tamno) :where(#b2) .bkj-venn .kr.on{fill:rgba(218,119,119,0.2);stroke:#da7777}
+:where(#b2) .bkj-venn .lece path{fill:#CA3C3B;opacity:0;transition:opacity .5s}
+:where(html.tamno) :where(#b2) .bkj-venn .lece path{fill:#da7777}
+:where(#b2) .bkj-venn .lece path.on{opacity:.55;animation:bkjPuls 1.6s ease-in-out infinite}
+:where(#b2) .bkj-venn .nat{font-family:'Oswald',sans-serif;font-size:21px;font-weight:500;fill:#1F1F1F;text-anchor:middle;text-transform:uppercase;letter-spacing:1px}
+:where(html.tamno) :where(#b2) .bkj-venn .nat{fill:#d9d9d9}
+:where(#b2) .bkj-venn .lec{font-size:12.5px;font-weight:600;fill:#5f6368;text-anchor:middle;transition:fill .4s}
+:where(html.tamno) :where(#b2) .bkj-venn .lec{fill:#abacae}
+:where(#b2) .bkj-venn .lec.on{fill:#ffffff}
+:where(#b2) .bkj-venn .jed{font-size:20px;text-anchor:middle}
+:where(#b2) .bkj-venn .jedtx{font-size:9px;fill:#5f6368;text-anchor:middle;font-style:italic}
+:where(html.tamno) :where(#b2) .bkj-venn .jedtx{fill:#abacae}
+@keyframes bkjPuls{0%,100%{opacity:.45}50%{opacity:.75}}
+:where(#b2) .bkj-prek{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:18px}
+:where(#b2) .bkj-prek button{font:inherit;font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:10px;padding:9px 14px 9px 10px;border-radius:999px;border:1.5px solid #ECE7E5;background:#ffffff;color:#1F1F1F;cursor:pointer;transition:border-color .3s,background .3s}
+:where(html.tamno) :where(#b2) .bkj-prek button{border:1.5px solid #2b2623;background:#1b1b1b;color:#d9d9d9}
+:where(#b2) .bkj-prek button i{position:relative;width:38px;height:22px;border-radius:999px;background:#d9cfcc;transition:background .3s;flex:none}
+:where(html.tamno) :where(#b2) .bkj-prek button i{background:#38312f}
+:where(#b2) .bkj-prek button i:after{content:"";position:absolute;top:3px;left:3px;width:16px;height:16px;border-radius:50%;background:#ffffff;transition:transform .3s cubic-bezier(.5,1.6,.5,1)}
+:where(html.tamno) :where(#b2) .bkj-prek button i:after{background:#1b1b1b}
+:where(#b2) .bkj-prek button[aria-checked=true]{border-color:#CA3C3B;background:#fbeceb}
+:where(html.tamno) :where(#b2) .bkj-prek button[aria-checked=true]{background:#281b1a}
+:where(#b2) .bkj-prek button[aria-checked=true] i{background:#CA3C3B}
+:where(#b2) .bkj-prek button[aria-checked=true] i:after{transform:translateX(16px)}
+:where(#b2) .bkj-prek button.ispao{animation:bkjTres .45s}
+@keyframes bkjTres{0%,100%{transform:none}20%{transform:translateX(-6px) rotate(-2deg)}40%{transform:translateX(6px) rotate(2deg)}60%{transform:translateX(-4px)}80%{transform:translateX(3px)}}
+:where(#b2) .bkj-mjer{display:grid;gap:12px}
+:where(#b2) .bkj-red{display:grid;grid-template-columns:92px 1fr 118px;gap:12px;align-items:center;font-size:14px}
+:where(#b2) .bkj-red b{font-weight:600}
+:where(#b2) .bkj-traka{height:14px;border-radius:999px;background:#ECE7E5;overflow:hidden}
+:where(html.tamno) :where(#b2) .bkj-traka{background:#2b2623}
+:where(#b2) .bkj-traka span{display:block;height:100%;width:50%;border-radius:999px;background:#9aa0a6;transition:width .8s cubic-bezier(.3,1.3,.5,1),background .5s}
+:where(#b2) .bkj-traka span.lose{background:#CA3C3B}
+:where(#b2) .bkj-traka span.dobro{background:#4f8a5b}
+:where(#b2) .bkj-red em{font-style:normal;color:#5f6368;font-size:13px;text-align:right}
+:where(html.tamno) :where(#b2) .bkj-red em{color:#abacae}
+:where(#b2) .bkj-presuda{margin-top:18px;background:#ffffff;border:1px solid #ECE7E5;box-shadow:inset 5px 0 0 #CA3C3B;border-radius:14px;padding:14px 18px 14px 22px;font-size:15.5px;min-height:76px;display:flex;align-items:center;gap:14px}
+:where(html.tamno) :where(#b2) .bkj-presuda{background:#1b1b1b;border:1px solid #2b2623}
+:where(#b2) .bkj-presuda .em{font-size:30px;line-height:1;flex:none;display:inline-block}
+:where(#b2) .bkj-presuda.nova .em{animation:bkjSkok .5s}
+@keyframes bkjSkok{0%{transform:scale(.3) rotate(-20deg)}70%{transform:scale(1.2) rotate(6deg)}100%{transform:none}}
+:where(#b2) .bkj-sitno{margin-top:14px;font-size:13px;color:#5f6368}
+:where(html.tamno) :where(#b2) .bkj-sitno{color:#abacae}
+@media(max-width:860px){:where(#b2) .bkj-mreza{grid-template-columns:1fr;gap:18px}
+:where(#b2) .bkj-venn{max-width:340px}}
+@media(max-width:480px){:where(#b2) .bkj-red{grid-template-columns:78px 1fr 96px;gap:8px;font-size:13px}
+:where(#b2) .bkj-prek button{font-size:14px}}
+@media (prefers-reduced-motion:reduce){:where(#b2) .bkj *{animation:none!important;transition:none!important}}</style>
 
-<section class="panel sek">
-  <div class="cj-glava reveal"><div class="tko"><img src="../assets/logo_vjestak.webp" alt=""><div><h2>Samostalna djelatnost sudskog vještaka</h2><p>Samostalna djelatnost sudskog vještaka za građevinarstvo i procjenu vrijednosti nekretnina Stjepan Levak<br>Ilirska 93, 31000 Osijek · Matični broj: 080204490</p></div></div>
-    <a class="btn btn-csv" href="https://drive.google.com/file/d/1AuJxCLO1sOzaEyRBKXSWX9RHgRFBWWAo/view?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> CSV datoteka za preuzimanje</a></div>
-  <div class="grupe">
-    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg> Procjembeni elaborat / građevinsko vještačenje</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
-      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Stan</td><td class="c">280,00 €</td><td class="b">250,00 €</td></tr>
-      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Obiteljska kuća</td><td class="c">400,00 €</td><td class="b">350,00 €</td></tr>
-      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Zemljište</td><td class="c">330,00 €</td><td class="b">300,00 €</td></tr>
-      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Poslovni prostor</td><td class="c">625,00 €</td><td class="b">500,00 €</td></tr>
-      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Poslovna zgrada</td><td class="c">1.250,00 €</td><td class="b">1.000,00 €</td></tr>
-    </tbody></table></div>
-    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Stan</td><td class="c">140,00 €</td><td class="b">125,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Kuća</td><td class="c">200,00 €</td><td class="b">175,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Zemljište</td><td class="c">160,00 €</td><td class="b">150,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Poslovni prostor</td><td class="c">630,00 €</td><td class="b">250,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Poslovna zgrada</td><td class="c">630,00 €</td><td class="b">500,00 €</td></tr>
-    </tbody></table></div>
-    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg> Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Stan</td><td class="c">60,00 €</td><td class="b">60,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Kuća</td><td class="c">100,00 €</td><td class="b">100,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Zemljište</td><td class="c">60,00 €</td><td class="b">60,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Poslovni prostor</td><td class="c">100,00 €</td><td class="b">100,00 €</td></tr>
-      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Poslovna zgrada</td><td class="c">150,00 €</td><td class="b">150,00 €</td></tr>
-    </tbody></table></div>
-    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg> Ishođenje dokumentacije iz arhiva</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
-      <tr><td><span class="sr">Ishođenje dokumentacije iz arhiva – </span>Kuća</td><td class="c">60,00 €</td><td class="b">62,50 €</td></tr>
-      <tr><td><span class="sr">Ishođenje dokumentacije iz arhiva – </span>Poslovna zgrada</td><td class="c">120,00 €</td><td class="b">125,00 €</td></tr>
-    </tbody></table></div>
+<section class="panel sek siva bkj" id="bkj">
+  <div class="reveal">
+    <div class="eyebrow">Naš moto</div>
+    <h2>Radimo <span>brzo</span>, <span>kvalitetno</span> i <span>jeftino</span></h2>
+    <p class="podnaslov"><b>Mala napomena:</b> klijent može izabrati samo <b>dvije od tri</b> stvari. Ako je brzo i jeftino, ne može biti kvalitetno. Ako je kvalitetno i jeftino, ne može biti brzo. A ako je brzo i kvalitetno… pa, pogađate, ne može biti jeftino.</p>
   </div>
-  <p class="reveal" style="font-size:12.5px;color:var(--siva-tekst);margin-top:16px" data-t="1">* Bazna cijena: cijena koja je vrijedila 10.09.2026. ili na dan uvođenja usluge.</p>
+  <div class="bkj-mreza reveal">
+    <svg class="bkj-venn" viewBox="0 0 400 360" role="img" aria-label="Vennov dijagram: brzo, kvalitetno, jeftino. U sredini, gdje su sve tri, nalazi se samo jednorog.">
+      <defs>
+        <clipPath id="bkjCB"><circle cx="145" cy="130" r="105"/></clipPath>
+        <clipPath id="bkjCK"><circle cx="255" cy="130" r="105"/></clipPath>
+        <clipPath id="bkjCJ"><circle cx="200" cy="225" r="105"/></clipPath>
+      </defs>
+      <circle class="kr" data-k="B" cx="145" cy="130" r="105"/>
+      <circle class="kr" data-k="K" cx="255" cy="130" r="105"/>
+      <circle class="kr" data-k="J" cx="200" cy="225" r="105"/>
+      <g class="lece">
+        <g clip-path="url(#bkjCB)"><path data-p="BK" d="M255 25a105 105 0 1 1 0 210a105 105 0 1 1 0-210z"/></g>
+        <g clip-path="url(#bkjCB)"><path data-p="BJ" d="M200 120a105 105 0 1 1 0 210a105 105 0 1 1 0-210z"/></g>
+        <g clip-path="url(#bkjCK)"><path data-p="KJ" d="M200 120a105 105 0 1 1 0 210a105 105 0 1 1 0-210z"/></g>
+      </g>
+      <circle cx="200" cy="165" r="27" fill="#F7F5F4" stroke="#d9cfcc" stroke-dasharray="3 3"/>
+      <text class="nat" x="92" y="98">Brzo</text>
+      <text class="nat" x="308" y="98">Kvalitetno</text>
+      <text class="nat" x="200" y="298">Jeftino</text>
+      <text class="lec" data-p="BK" x="200" y="74">SKUPO 💸</text>
+      <text class="lec" data-p="BJ" x="138" y="220">FUŠ 🔧</text>
+      <text class="lec" data-p="KJ" x="262" y="220">SPORO 🐌</text>
+      <text class="jed" x="200" y="166">🦄</text>
+      <text class="jedtx" x="200" y="183">sve troje</text>
+    </svg>
+    <div>
+      <div class="bkj-prek" role="group" aria-label="Izaberite dvije od tri">
+        <button type="button" role="switch" data-k="B" aria-checked="false"><i></i>Brzo</button>
+        <button type="button" role="switch" data-k="K" aria-checked="false"><i></i>Kvalitetno</button>
+        <button type="button" role="switch" data-k="J" aria-checked="false"><i></i>Jeftino</button>
+      </div>
+      <div class="bkj-mjer" aria-live="polite">
+        <div class="bkj-red"><b>Cijena</b><div class="bkj-traka"><span data-m="c"></span></div><em data-o="c"></em></div>
+        <div class="bkj-red"><b>Čekanje</b><div class="bkj-traka"><span data-m="r"></span></div><em data-o="r"></em></div>
+        <div class="bkj-red"><b>Kvaliteta</b><div class="bkj-traka"><span data-m="q"></span></div><em data-o="q"></em></div>
+      </div>
+      <div class="bkj-presuda"><span class="em">🤔</span><span class="tx"></span></div>
+      <p class="bkj-sitno">Probajte uključiti sva tri. Mi smo probali. 😉</p>
+    </div>
+  </div>
 </section>
+
+<script>
+(function(){
+  var s=document.getElementById('bkj'); if(!s) return;
+  var gumbi=[].slice.call(s.querySelectorAll('.bkj-prek button'));
+  var odabir=['B','K'], rucno=false;
+  /* [cijena %, klasa, opis] [čekanje %, …] [kvaliteta %, …], emoji, presuda */
+  var P={
+    BK:{c:[94,'lose','auu…'],r:[12,'dobro','već jučer'],q:[100,'dobro','vrhunska'],e:'💸',t:'<b>Brzo + kvalitetno</b> = ne može biti jeftino. Novčanik je upozoren.'},
+    BJ:{c:[12,'dobro','sitniš'],r:[12,'dobro','odmah'],q:[14,'lose','kako-tako'],e:'🔧',t:'<b>Brzo + jeftino</b> = ne može biti kvalitetno. Fuš je fuš.'},
+    KJ:{c:[14,'dobro','povoljno'],r:[95,'lose','kad stignemo'],q:[100,'dobro','vrhunska'],e:'🐌',t:'<b>Kvalitetno + jeftino</b> = ne može biti brzo. Puž je krenuo, stići će.'}
+  };
+  function prikazi(ispao){
+    var kljuc=['B','K','J'].filter(function(k){return odabir.indexOf(k)>-1}).join('');
+    gumbi.forEach(function(g){
+      g.setAttribute('aria-checked',odabir.indexOf(g.dataset.k)>-1);
+      if(g.dataset.k===ispao){g.classList.remove('ispao');void g.offsetWidth;g.classList.add('ispao');}
+    });
+    [].forEach.call(s.querySelectorAll('.kr'),function(c){c.classList.toggle('on',odabir.indexOf(c.dataset.k)>-1)});
+    [].forEach.call(s.querySelectorAll('[data-p]'),function(p){p.classList.toggle('on',p.dataset.p===kljuc)});
+    var d=P[kljuc]||{c:[50,'','?'],r:[50,'','?'],q:[50,'','?'],e:'🤔',t:'Izaberite još jednu. Dvije su besplatne, treća nije dostupna.'};
+    ['c','r','q'].forEach(function(m){
+      var sp=s.querySelector('[data-m='+m+']'); sp.style.width=d[m][0]+'%'; sp.className=d[m][1];
+      s.querySelector('[data-o='+m+']').textContent=d[m][2];
+    });
+    var pr=s.querySelector('.bkj-presuda');
+    pr.querySelector('.em').textContent=d.e; pr.querySelector('.tx').innerHTML=d.t;
+    pr.classList.remove('nova'); void pr.offsetWidth; pr.classList.add('nova');
+  }
+  function klik(k){
+    var ispao=null, i=odabir.indexOf(k);
+    if(i>-1){ odabir.splice(i,1); }
+    else { odabir.push(k); if(odabir.length>2) ispao=odabir.shift(); }
+    prikazi(ispao);
+  }
+  gumbi.forEach(function(g){g.addEventListener('click',function(){rucno=true;klik(g.dataset.k)})});
+  prikazi();
+  /* samostalna demonstracija dok posjetitelj ne klikne (samo kad je sekcija na ekranu) */
+  if(window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  var vidi=false, red=['J','B','K'], n=0;
+  if('IntersectionObserver' in window) new IntersectionObserver(function(e){vidi=e[0].isIntersecting},{threshold:.4}).observe(s);
+  setInterval(function(){ if(vidi && !rucno){ klik(red[n++%3]); } },3200);
+})();
+</script>
 </div>
-<div class="blok" id="b3" data-blok="03_obrt_kobo">
+<div class="blok" id="b3" data-blok="03_sudski_vjestak">
 <style>:where(#b3) .cj-glava{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
 :where(#b3) .cj-glava .tko{display:flex;gap:16px;align-items:center}
 :where(#b3) .cj-glava img{width:64px;height:64px;border-radius:12px;border:1px solid var(--rub);padding:4px;background:#fff}
@@ -141,6 +222,77 @@
 @media(max-width:480px){:where(#b3) td,:where(#b3) th{padding-left:12px;padding-right:12px}
 :where(#b3) td.c{font-size:16px}}</style>
 
+<section class="panel sek">
+  <div class="cj-glava reveal"><div class="tko"><img src="../assets/logo_vjestak.webp" alt=""><div><h2>Samostalna djelatnost sudskog vještaka</h2><p>Samostalna djelatnost sudskog vještaka za građevinarstvo i procjenu vrijednosti nekretnina Stjepan Levak<br>Ilirska 93, 31000 Osijek · Matični broj: 080204490</p></div></div>
+    <a class="btn btn-csv" href="https://drive.google.com/file/d/1AuJxCLO1sOzaEyRBKXSWX9RHgRFBWWAo/view?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> CSV datoteka za preuzimanje</a></div>
+  <div class="grupe">
+    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 10.5 12 3l9 7.5V21H3z"/><path d="M9 21v-6h6v6"/></svg> Procjembeni elaborat / građevinsko vještačenje</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
+      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Stan</td><td class="c">280,00 €</td><td class="b">250,00 €</td></tr>
+      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Obiteljska kuća</td><td class="c">400,00 €</td><td class="b">350,00 €</td></tr>
+      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Zemljište</td><td class="c">330,00 €</td><td class="b">300,00 €</td></tr>
+      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Poslovni prostor</td><td class="c">625,00 €</td><td class="b">500,00 €</td></tr>
+      <tr><td><span class="sr">Procjembeni elaborat / građevinsko vještačenje – </span>Poslovna zgrada</td><td class="c">1.250,00 €</td><td class="b">1.000,00 €</td></tr>
+    </tbody></table></div>
+    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg> Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Stan</td><td class="c">140,00 €</td><td class="b">125,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Kuća</td><td class="c">200,00 €</td><td class="b">175,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Zemljište</td><td class="c">160,00 €</td><td class="b">150,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Poslovni prostor</td><td class="c">630,00 €</td><td class="b">250,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti sa pregledom nekretnine – </span>Poslovna zgrada</td><td class="c">630,00 €</td><td class="b">500,00 €</td></tr>
+    </tbody></table></div>
+    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="m7 14 4-4 3 3 5-6"/></svg> Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Stan</td><td class="c">60,00 €</td><td class="b">60,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Kuća</td><td class="c">100,00 €</td><td class="b">100,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Zemljište</td><td class="c">60,00 €</td><td class="b">60,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Poslovni prostor</td><td class="c">100,00 €</td><td class="b">100,00 €</td></tr>
+      <tr><td><span class="sr">Mišljenje o tržišnoj vrijednosti bez pregleda nekretnine – </span>Poslovna zgrada</td><td class="c">150,00 €</td><td class="b">150,00 €</td></tr>
+    </tbody></table></div>
+    <div class="grupa reveal"><h3><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M8 8h8M8 12h8M8 16h5"/></svg> Ishođenje dokumentacije iz arhiva</h3><table><thead><tr><th>Usluga</th><th>Cijena (od)</th><th>Bazna cijena*</th></tr></thead><tbody>
+      <tr><td><span class="sr">Ishođenje dokumentacije iz arhiva – </span>Kuća</td><td class="c">60,00 €</td><td class="b">62,50 €</td></tr>
+      <tr><td><span class="sr">Ishođenje dokumentacije iz arhiva – </span>Poslovna zgrada</td><td class="c">120,00 €</td><td class="b">125,00 €</td></tr>
+    </tbody></table></div>
+  </div>
+  <p class="reveal" style="font-size:12.5px;color:var(--siva-tekst);margin-top:16px" data-t="1">* Bazna cijena: cijena koja je vrijedila 10.09.2026. ili na dan uvođenja usluge.</p>
+</section>
+</div>
+<div class="blok" id="b4" data-blok="04_obrt_kobo">
+<style>:where(#b4) .cj-glava{display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin-bottom:24px}
+:where(#b4) .cj-glava .tko{display:flex;gap:16px;align-items:center}
+:where(#b4) .cj-glava img{width:64px;height:64px;border-radius:12px;border:1px solid var(--rub);padding:4px;background:#fff}
+:where(html.tamno) :where(#b4) .cj-glava img{border:1px solid #2b2623;background:#1b1b1b}
+:where(#b4) .cj-glava h2{font-size:clamp(22px,2.6vw,30px)}
+:where(#b4) .cj-glava p{font-size:13.5px;color:var(--siva-tekst)}
+:where(html.tamno) :where(#b4) .cj-glava p{color:#abacae}
+:where(#b4) .btn-csv{border:1.5px solid var(--crvena);color:var(--crvena);padding:10px 18px;font-size:14px}
+:where(html.tamno) :where(#b4) .btn-csv{color:#da7777}
+:where(#b4) .btn-csv:hover{background:#fbeceb}
+:where(html.tamno) :where(#b4) .btn-csv:hover{background:#281b1a}
+:where(#b4) .grupe{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+:where(#b4) .grupa{background:#fff;border:1px solid var(--rub);border-radius:16px;overflow:hidden}
+:where(html.tamno) :where(#b4) .grupa{background:#1b1b1b;border:1px solid #2b2623}
+:where(#b4) .grupa h3{font-family:'Noto Sans';font-weight:600;font-size:15px;padding:14px 18px;background:var(--svijetla);border-bottom:1px solid var(--rub);display:flex;gap:10px;align-items:center}
+:where(html.tamno) :where(#b4) .grupa h3{background:#231f1d;border-bottom:1px solid #2b2623}
+:where(#b4) .grupa h3 svg{width:18px;height:18px;color:var(--crvena);flex:none}
+:where(html.tamno) :where(#b4) .grupa h3 svg{color:#da7777}
+:where(#b4) table{width:100%;border-collapse:collapse;font-size:14.5px}
+:where(#b4) th{font-size:11.5px;text-transform:uppercase;letter-spacing:.8px;color:var(--siva-tekst);font-weight:500;text-align:right;padding:10px 18px 6px}
+:where(html.tamno) :where(#b4) th{color:#abacae}
+:where(#b4) th:first-child{text-align:left}
+:where(#b4) td{padding:10px 18px;border-top:1px solid var(--rub);text-align:right;white-space:nowrap}
+:where(html.tamno) :where(#b4) td{border-top:1px solid #2b2623}
+:where(#b4) td:first-child{text-align:left;white-space:normal}
+:where(#b4) td.c{font-family:'Oswald';font-size:18px;font-weight:500;color:var(--crvena-tamna)}
+:where(html.tamno) :where(#b4) td.c{color:#ff5252}
+:where(#b4) td.b{color:var(--siva-tekst);font-size:13.5px}
+:where(html.tamno) :where(#b4) td.b{color:#abacae}
+:where(#b4) tr:hover td{background:#fdf6f5}
+:where(html.tamno) :where(#b4) tr:hover td{background:#241918}
+:where(#b4) .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+:where(#b4) .siroka{grid-column:1/-1}
+@media(max-width:860px){:where(#b4) .grupe{grid-template-columns:1fr}}
+@media(max-width:480px){:where(#b4) td,:where(#b4) th{padding-left:12px;padding-right:12px}
+:where(#b4) td.c{font-size:16px}}</style>
+
 <section class="panel sek siva">
   <div class="cj-glava reveal"><div class="tko"><img src="../assets/logo_kobo.webp" alt=""><div><h2>Obrt KOBO</h2><p>Obrt KOBO, vl. Stjepan Levak<br>Hrvatske Republike 43, 31000 Osijek · Matični broj: 97941077</p></div></div>
     <a class="btn btn-csv" href="https://drive.google.com/file/d/1P4AvWkpTkRAXS2fBWJl354htZuHoXlj6/view?usp=sharing" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M4 21h16"/></svg> CSV datoteka za preuzimanje</a></div>
@@ -160,14 +312,14 @@
   <p class="reveal" style="font-size:12.5px;color:var(--siva-tekst);margin-top:16px" data-t="2">* Bazna cijena: cijena koja je vrijedila 10.09.2026. ili na dan uvođenja usluge.</p>
 </section>
 </div>
-<div class="blok" id="b4" data-blok="04_kontakt">
-<style>:where(#b4) .cta{background:linear-gradient(120deg,var(--crvena) 0%,#a92e2d 60%,var(--bordo) 100%);color:#fff;padding:38px clamp(22px,5vw,64px)}
-:where(#b4) .cta-in{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
-:where(#b4) .cta h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:6px}
-:where(#b4) .cta p{color:rgba(255,255,255,.86);max-width:600px}
-:where(#b4) .cta .akc{display:flex;gap:12px;flex-wrap:wrap}
-:where(#b4) .cta .btn-bijela{background:#fff;color:var(--crvena-tamna)}
-:where(#b4) .cta .btn-bijela:hover{background:#fff3f2}</style>
+<div class="blok" id="b5" data-blok="05_kontakt">
+<style>:where(#b5) .cta{background:linear-gradient(120deg,var(--crvena) 0%,#a92e2d 60%,var(--bordo) 100%);color:#fff;padding:38px clamp(22px,5vw,64px)}
+:where(#b5) .cta-in{display:flex;justify-content:space-between;align-items:center;gap:26px;flex-wrap:wrap}
+:where(#b5) .cta h2{font-size:clamp(24px,2.8vw,32px);margin-bottom:6px}
+:where(#b5) .cta p{color:rgba(255,255,255,.86);max-width:600px}
+:where(#b5) .cta .akc{display:flex;gap:12px;flex-wrap:wrap}
+:where(#b5) .cta .btn-bijela{background:#fff;color:var(--crvena-tamna)}
+:where(#b5) .cta .btn-bijela:hover{background:#fff3f2}</style>
 <section class="panel cta">
   <div class="cta-in reveal">
     <div><h2>Trebate procjenu ili vještačenje?</h2><p>Javite se i dogovorite termin. Osijek, Slavonija, Baranja i cijela Hrvatska.</p></div>
@@ -182,5 +334,5 @@
 html.tamno [data-t="2"]{color:#abacae !important}</style>
 </main>
 <footer class="pod"><div class="pod-jedan">Stjepan Levak · <a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a> · © 2026 Sva prava pridržana</div></footer>
-<script src="../web.js?v=202612260950" defer></script>
+<script src="../web.js?v=202612261106" defer></script>
 </body></html>
