@@ -208,6 +208,10 @@ html.tamno .pt a:hover img{filter:none;opacity:1}
 @media(max-width:760px){html.tamno .pt img{filter:none;opacity:1}}
 html.tamno .logo .l-s{display:none}html.tamno .logo .l-t{display:block}
 .logo .l-t{display:none}
+html.tamno .su .l-s{display:none}html.tamno .su .l-t{display:block;filter:grayscale(1);opacity:.75}
+html.tamno .su a[style]{background:#1b1b1b!important}
+html.tamno .su a:hover .l-t{filter:none;opacity:1}
+@media(max-width:560px){html.tamno .su .l-t{filter:none;opacity:1}}
 .tema{flex:none;width:40px;height:40px;border-radius:50%;border:1px solid var(--rub);background:none;color:var(--tamna);cursor:pointer;
   display:grid;place-items:center;margin-left:6px;transition:background .15s,border-color .15s,color .15s}
 .tema:hover{background:#fbeceb;color:var(--crvena-tamna);border-color:#f1c9c6}

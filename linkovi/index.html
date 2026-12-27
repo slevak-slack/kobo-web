@@ -11,7 +11,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600&family=Noto+Sans:wght@400;500;600&display=swap" rel="stylesheet">
 <script>try{if(localStorage.getItem('kobo-tema')==='tamno')document.documentElement.classList.add('tamno')}catch(e){}</script>
-<link rel="stylesheet" href="../stil.css?v=202612270235">
+<link rel="stylesheet" href="../stil.css?v=202612270239">
 </head><body>
 <header class="zag"><div class="zag-in">
   <a class="logo" href="../"><img class="l-s" src="../assets/logo_proziran.webp" alt="KOBO" width="44" height="44"><img class="l-t" src="../assets/logo_tamno.webp" alt="KOBO" width="44" height="44"></a>
@@ -48,6 +48,7 @@
 :where(#b2) .su a:hover{transform:translateY(-3px);box-shadow:0 12px 26px rgba(31,31,31,.1)}
 :where(#b2) .su img{max-width:100%;max-height:70px;object-fit:contain;filter:grayscale(1);opacity:.8;transition:filter .3s,opacity .3s}
 :where(#b2) .su a:hover img{filter:none;opacity:1}
+:where(#b2) .su .l-t{display:none}
 @media(max-width:1000px){:where(#b2) .su{grid-template-columns:repeat(3,1fr)}}
 @media(max-width:560px){:where(#b2) .su{grid-template-columns:repeat(2,1fr);gap:10px}
 :where(#b2) .su a{height:90px}
@@ -55,12 +56,12 @@
 <section class="panel sek siva">
   <div class="sek-glava reveal"><div class="eyebrow">Mreža</div><h2 class="naslov">Poslovni suradnici</h2></div>
   <div class="su reveal">
-    <a href="https://estate.hr/hr/" target="_blank" rel="noopener"><img src="../assets/sur_1.webp" alt="Estate"></a>
-    <a href="https://diastproject.hr/" target="_blank" rel="noopener"><img src="../assets/sur_2.webp" alt="Diast project"></a>
-    <a href="https://www.grunt-nekretnine.hr/" target="_blank" rel="noopener"><img src="../assets/sur_3.webp" alt="Grunt nekretnine"></a>
-    <a href="https://konto-promet.hr/" target="_blank" rel="noopener"><img src="../assets/sur_4.webp" alt="Konto promet"></a>
-    <a href="https://www.hardiconsulting.hr/hr/" target="_blank" rel="noopener"><img src="../assets/sur_5.webp" alt="Hardi consulting"></a>
-    <a href="https://pronaikon.hr/" target="_blank" rel="noopener" style="background:#111"><img src="../assets/sur_6.webp" alt="Pronaikon" style="filter:none;opacity:1"></a>
+    <a href="https://estate.hr/hr/" target="_blank" rel="noopener"><img class="l-s" src="../assets/sur_1.webp" alt="Estate"><img class="l-t" src="../assets/sur_1_t.webp" alt="Estate" loading="lazy"></a>
+    <a href="https://diastproject.hr/" target="_blank" rel="noopener"><img class="l-s" src="../assets/sur_2.webp" alt="Diast project"><img class="l-t" src="../assets/sur_2_t.webp" alt="Diast project" loading="lazy"></a>
+    <a href="https://www.grunt-nekretnine.hr/" target="_blank" rel="noopener"><img class="l-s" src="../assets/sur_3.webp" alt="Grunt nekretnine"><img class="l-t" src="../assets/sur_3_t.webp" alt="Grunt nekretnine" loading="lazy"></a>
+    <a href="https://konto-promet.hr/" target="_blank" rel="noopener"><img class="l-s" src="../assets/sur_4.webp" alt="Konto promet"><img class="l-t" src="../assets/sur_4_t.webp" alt="Konto promet" loading="lazy"></a>
+    <a href="https://www.hardiconsulting.hr/hr/" target="_blank" rel="noopener"><img class="l-s" src="../assets/sur_5.webp" alt="Hardi consulting"><img class="l-t" src="../assets/sur_5_t.webp" alt="Hardi consulting" loading="lazy"></a>
+    <a href="https://pronaikon.hr/" target="_blank" rel="noopener" style="background:#111"><img class="l-s" src="../assets/sur_6.webp" alt="Pronaikon" style="filter:none;opacity:1"><img class="l-t" src="../assets/sur_6_t.webp" alt="Pronaikon" loading="lazy"></a>
   </div>
 <div class="na-vrh"><a href="#" onclick="window.scrollTo({top:0,behavior:'smooth'});return false">Na vrh <span aria-hidden="true">↑</span></a></div>
 </section>
@@ -90,5 +91,5 @@
 </div>
 </main>
 <footer class="pod"><div class="pod-jedan">Stjepan Levak · <a class="pod-tel" href="tel:+385981932273">+385 98 193 2273</a> · © 2026 Sva prava pridržana</div></footer>
-<script src="../web.js?v=202612270235" defer></script>
+<script src="../web.js?v=202612270239" defer></script>
 </body></html>
