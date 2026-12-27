@@ -36,6 +36,17 @@
     e.preventDefault();H.classList.remove('cest-skr');try{sessionStorage.removeItem('kobo-cest')}catch(x){}
     window.scrollTo({top:0,behavior:'auto'});if(k&&!k.classList.contains('upaljeno'))setTimeout(function(){k.querySelector('.bz-upali').click();},900);});});
   if(rm)return;
+  // Djed Mraz povremeno proleti preko ostatka weba (ne dok je čestitka na zaslonu – tamo leti svoj)
+  var dw=document.querySelector('.bz-djed-web');
+  if(dw){
+    var cestVidljiva=function(){if(!k||!k.offsetParent)return false;var r=k.getBoundingClientRect();return r.bottom>innerHeight*.35;};
+    var leti=function(){
+      if(document.hidden||cestVidljiva()){sljedeci(6000+Math.random()*6000);return;}
+      dw.classList.remove('leti');void dw.offsetWidth;dw.classList.add('leti');sljedeci(40000+Math.random()*35000);};
+    var sljedeci=function(ms){setTimeout(leti,ms);};
+    dw.addEventListener('animationend',function(e){if(e.target===dw)dw.classList.remove('leti');});
+    sljedeci(/[?&]djed=1/.test(location.search)?1500:9000+Math.random()*7000);
+  }
   // pahulje: guste i bijele preko čestitke, rijetke i nježne po ostatku stranice
   var cv=document.createElement('canvas');cv.className='bz-snijeg';cv.setAttribute('aria-hidden','true');document.body.appendChild(cv);
   var c=cv.getContext('2d'),W,Hh,dpr=Math.min(window.devicePixelRatio||1,2),P=[],N=110;
