@@ -291,7 +291,7 @@ html:not(.tamno) .bz-djed-web .bz-iskra{fill:#e0a431}
 .bz-zag svg{display:block;margin-left:-30px}
 .zag.otv .bz-zag{display:none}
 .logo{position:relative}
-.bz-kapa{position:absolute;width:34px;height:28px;left:20px;top:-6px;transform:rotate(18deg);pointer-events:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.15))}
+.bz-kapa{position:absolute;z-index:2;width:34px;height:28px;left:20px;top:-6px;transform:rotate(18deg);pointer-events:none;filter:drop-shadow(0 1px 1px rgba(0,0,0,.15))}
 html.tamno .bz-kapa rect,html.tamno .bz-kapa circle{stroke:none}
 .bz-chip{align-items:center;gap:8px;margin:0 0 14px;padding:7px 15px;border-radius:999px;font-size:14px;font-weight:600;color:#fff;
   background:rgba(14,12,35,.45);border:1px solid rgba(255,210,122,.45);text-decoration:none;transition:background .2s}
