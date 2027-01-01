@@ -264,8 +264,16 @@ html.tamno .bz-dalje{background:#2a2424;color:#fff}
 .bz-tekst{top:84px}}
 @media(min-width:761px) and (max-height:640px){.bz-p{display:none}}
 .bz-djed{position:absolute;z-index:2;top:15%;left:0;width:clamp(300px,34vw,520px);pointer-events:none;will-change:transform;
-  transform:translate(105vw,0);animation:bz-let 26s linear 5s infinite}
+  transform:translate(105vw,0);animation:bz-let 30s linear 17.5s infinite}
 @keyframes bz-let{0%{transform:translate(105vw,60px)}38%{transform:translate(-105%,-40px)}100%{transform:translate(-105%,-40px)}}
+.bz-avion{position:absolute;z-index:2;top:12%;left:0;height:clamp(84px,8vw,118px);width:auto;max-width:none;pointer-events:none;will-change:transform;
+  transform:translate(105vw,0);animation:bz-let-av 30s linear 1.5s infinite}
+@keyframes bz-let-av{0%{transform:translate(105vw,10px)}50%,100%{transform:translate(-105%,-10px)}}
+.bz-avion-in{animation:bz-val-av 3.2s ease-in-out infinite}
+@keyframes bz-val-av{0%,100%{transform:translateY(-3px)}50%{transform:translateY(4px)}}
+.bz-avion svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 4px 10px rgba(0,0,0,.28))}
+.bz-elisa{transform-box:fill-box;transform-origin:center;animation:bz-elisa .16s linear infinite alternate}
+@keyframes bz-elisa{from{transform:scaleY(1)}to{transform:scaleY(.15)}}
 .bz-djed-in{animation:bz-val 1.7s ease-in-out infinite}
 @keyframes bz-val{0%,100%{transform:translateY(0) rotate(-3deg)}50%{transform:translateY(7px) rotate(-1deg)}}
 .bz-djed svg{display:block;width:100%;height:auto;overflow:visible;filter:drop-shadow(0 0 10px rgba(255,220,160,.18))}
@@ -273,7 +281,8 @@ html.tamno .bz-dalje{background:#2a2424;color:#fff}
 @keyframes bz-skok-sob{50%{transform:translateY(-3px)}}
 .bz-rud{animation:bz-tw 1.2s ease-in-out infinite}
 .bz-iskra{transform-box:fill-box;transform-origin:center;animation:bz-isk 1.1s ease-in-out calc(var(--i)*-.18s) infinite}
-@media(max-width:760px){.bz-djed{top:auto;bottom:45%;width:270px}}
+@media(max-width:760px){.bz-djed{top:auto;bottom:45%;width:270px}
+.bz-avion{top:auto;bottom:44%;height:84px}}
 @keyframes bz-isk{0%,100%{opacity:.2;transform:scale(.6)}50%{opacity:1;transform:scale(1.15)}}
 .bz-djed-web{display:none}
 html.bozic .bz-djed-web{display:block;position:fixed;z-index:98;top:92px;left:0;width:clamp(240px,24vw,380px);pointer-events:none;
@@ -299,7 +308,7 @@ html.tamno .bz-kapa rect,html.tamno .bz-kapa circle{stroke:none}
 .bz-chip:hover{background:rgba(255,210,122,.18);color:#fff}
 .bz-chip+.eyebrow{display:block}
 html.bozic .bz-snijeg{display:block;position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:99}
-@media(prefers-reduced-motion:reduce){.bz-djed,html.bozic .bz-djed-web{display:none}
+@media(prefers-reduced-motion:reduce){.bz-djed,.bz-avion,html.bozic .bz-djed-web{display:none}
 .bz-tr,.bz-etiketa,.bz-dalje svg,.upaljeno .bz-sjaj{animation:none}
 .upaljeno .bz-sjaj{opacity:.8}}
 /* ===== tamni način: osnova + tipka ===== */
